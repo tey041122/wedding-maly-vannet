@@ -19,58 +19,125 @@ const WEDDING = {
   backgroundMusic: "assets/music/wedding-music.mp3",
   schedule: [
     {
-      time: "3:00 AM",
+      day: "day1",
+      time: "3:00 PM",
+      timeKm: "០៣:០០ រសៀល",
       icon: "❧",
-      title: "Wedding preparations",
-      titleKm: "ពិធីរៀបចំមង្គលការ",
-      khmer: "ពិធីរៀបចំមង្គលការ",
-      description: "The family begins the day with joyful preparations for the ceremonies.",
-      descriptionKm: "ក្រុមគ្រួសារចាប់ផ្ដើមថ្ងៃដ៏រីករាយ ដោយរៀបចំពិធីមង្គលការ។"
+      title: "Buddhist blessing ceremony",
+      titleKm: "ពិធីសែនក្រុងពាលី",
+      khmer: "ពិធីសែនក្រុងពាលី",
+      description: "",
+      descriptionKm: ""
     },
     {
-      time: "5:30 AM",
+      day: "day1",
+      time: "4:30 PM",
+      timeKm: "០៤:៣០ រសៀល",
       icon: "☼",
-      title: "Monk blessing",
-      titleKm: "ពិធីសូត្រមន្ត",
-      khmer: "ពិធីសូត្រមន្ត",
-      description: "A peaceful blessing and prayers for happiness and a harmonious life together.",
-      descriptionKm: "ទទួលពរជ័យ និងសេចក្តីប្រាថ្នាឱ្យមានសុភមង្គលក្នុងជីវិតគូ។"
+      title: "Monk blessing and Paritta chanting",
+      titleKm: "ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត",
+      khmer: "ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត",
+      description: "",
+      descriptionKm: ""
     },
     {
-      time: "8:00 AM",
-      icon: "❀",
-      title: "Tea ceremony",
-      titleKm: "ពិធីជូនតែ",
-      khmer: "ពិធីជូនតែ",
-      description: "Families gather to honor one another and share a traditional Cambodian offering.",
-      descriptionKm: "ក្រុមគ្រួសារជួបជុំគ្នា ដើម្បីគោរព និងចែករំលែកតាមប្រពៃណី។"
-    },
-    {
-      time: "10:30 AM",
-      icon: "✂",
-      title: "Hair-cutting ceremony",
-      titleKm: "ពិធីកាត់សក់",
-      khmer: "ពិធីកាត់សក់",
-      description: "A joyful symbolic ritual offering wishes for a fresh and fortunate beginning.",
-      descriptionKm: "ពិធីប្រពៃណីដ៏រីករាយ ជានិមិត្តរូបនៃការចាប់ផ្ដើមថ្មី និងសិរីមង្គល។"
-    },
-    {
-      time: "12:00 PM",
-      icon: "❦",
-      title: "Wedding blessings",
-      titleKm: "ពិធីចងដៃ",
-      khmer: "ពិធីចងដៃ",
-      description: "Loved ones offer blessings as the couple begins their married life together.",
-      descriptionKm: "សាច់ញាតិជូនពរ ខណៈគូស្វាមីភរិយាចាប់ផ្ដើមជីវិតរួមគ្នា។"
-    },
-    {
+      day: "day1",
       time: "5:00 PM",
+      timeKm: "០៥:០០ ល្ងាច",
+      icon: "❀",
+      title: "Offering of Khan Slak",
+      titleKm: "ពិធីជាវខាន់ស្លា",
+      khmer: "ពិធីជាវខាន់ស្លា",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day1",
+      time: "6:00 PM",
+      timeKm: "០៦:០០ ល្ងាច",
       icon: "♡",
-      title: "Wedding celebration",
-      titleKm: "ពិធីជប់លៀងមង្គលការ",
-      khmer: "ពិធីអាពាហ៍ពិពាហ៍",
-      description: "Join us at the bride’s family home for an evening of celebration and togetherness.",
-      descriptionKm: "សូមអញ្ជើញចូលរួមជាមួយយើងខ្ញុំ នៅគេហដ្ឋានកូនក្រមុំ ដើម្បីអបអរសាទរពិធីមង្គលការ។"
+      title: "Guest reception and evening dinner",
+      titleKm: "អញ្ជើញភ្ញៀវកិត្តិយសពិសាអាហារពេលល្ងាច",
+      khmer: "អញ្ជើញភ្ញៀវកិត្តិយសពិសាអាហារពេលល្ងាច",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "6:30 AM",
+      timeKm: "០៦:៣០ ព្រឹក",
+      icon: "❦",
+      title: "Guest gathering and procession preparation",
+      titleKm: "ជួបជុំភ្ញៀវកិត្តិយស និងរៀបចំពិធីហែជំនូន",
+      khmer: "ជួបជុំភ្ញៀវកិត្តិយស និងរៀបចំពិធីហែជំនូន",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "7:00 AM",
+      timeKm: "០៧:០០ ព្រឹក",
+      icon: "❧",
+      title: "Dowry procession",
+      titleKm: "ពិធីហែជំនូនចូលរោងជ័យ",
+      khmer: "ពិធីហែជំនូនចូលរោងជ័យ",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "7:30 AM",
+      timeKm: "០៧:៣០ ព្រឹក",
+      icon: "☼",
+      title: "Tea and betel ceremony",
+      titleKm: "ពិធីចៅមហានិយាយជើងការ និងរាប់ផ្លែឈើ",
+      khmer: "ពិធីចៅមហានិយាយជើងការ និងរាប់ផ្លែឈើ",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "9:00 AM",
+      timeKm: "០៩:០០ ព្រឹក",
+      icon: "✂",
+      title: "Hair cutting ceremony",
+      titleKm: "ពិធីកាត់សក់បង្កក់សិរី កូនប្រុស និងកូនស្រី",
+      khmer: "ពិធីកាត់សក់បង្កក់សិរី កូនប្រុស និងកូនស្រី",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "10:30 AM",
+      timeKm: "១០:៣០ ព្រឹក",
+      icon: "❀",
+      title: "Blessing, spinning, and tying the wrists",
+      titleKm: "ពិធីសំពះផ្ទឹម បង្វិលពពិល និងគួចចំណងដៃ",
+      khmer: "ពិធីសំពះផ្ទឹម បង្វិលពពិល និងគួចចំណងដៃ",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "12:00 PM",
+      timeKm: "១២:០០ ថ្ងៃត្រង់",
+      icon: "❦",
+      title: "Guest reception and lunch",
+      titleKm: "អញ្ជើញភ្ញៀវកិត្តិយសពិសាអាហារថ្ងៃត្រង់",
+      khmer: "អញ្ជើញភ្ញៀវកិត្តិយសពិសាអាហារថ្ងៃត្រង់",
+      description: "",
+      descriptionKm: ""
+    },
+    {
+      day: "day2",
+      time: "5:00 PM",
+      timeKm: "០៥:០០ ល្ងាច",
+      icon: "♡",
+      title: "Guest reception and evening dinner",
+      titleKm: "ទទួលបដិសណ្ឋារកិច្ចភ្ញៀវកិត្តិយស និងអញ្ជើញពិសាអាហារពេលល្ងាច",
+      khmer: "ទទួលបដិសណ្ឋារកិច្ចភ្ញៀវកិត្តិយស និងអញ្ជើញពិសាអាហារពេលល្ងាច",
+      description: "",
+      descriptionKm: ""
     }
   ],
   gallery: [
@@ -225,9 +292,33 @@ function renderWeddingDetails() {
 
 function renderSchedule() {
   const list = document.getElementById("schedule-list");
-  list.replaceChildren(...WEDDING.schedule.map((event) => {
+  const elements = [];
+  let previousDay = "";
+  let dayEventIndex = 0;
+
+  WEDDING.schedule.forEach((event) => {
+    if (event.day !== previousDay) {
+      previousDay = event.day;
+      dayEventIndex = 0;
+      const dayHeader = document.createElement("li");
+      dayHeader.className = "timeline-day reveal";
+      const dayTitle = document.createElement("span");
+      dayTitle.className = "timeline-day-title";
+      dayTitle.textContent = currentLanguage === "km"
+        ? event.day === "day1"
+          ? "ថ្ងៃទី១ — ថ្ងៃអាទិត្យ ទី២៧ ខែធ្នូ ឆ្នាំ២០២៦"
+          : "ថ្ងៃទី២ — ថ្ងៃចន្ទ ទី២៨ ខែធ្នូ ឆ្នាំ២០២៦"
+        : event.day === "day1"
+          ? "Day 1 – Sunday, 27 December 2026"
+          : "Day 2 – Monday, 28 December 2026";
+      dayHeader.append(dayTitle);
+      elements.push(dayHeader);
+    }
+
     const item = document.createElement("li");
-    item.className = "timeline-item reveal";
+    item.className = `timeline-item timeline-item--${dayEventIndex % 2 === 0 ? "left" : "right"} reveal`;
+    item.style.gridColumn = dayEventIndex % 2 === 0 ? "1" : "2";
+    dayEventIndex += 1;
 
     const icon = document.createElement("span");
     icon.className = "timeline-icon";
@@ -238,19 +329,26 @@ function renderSchedule() {
     copy.className = "timeline-copy";
     const time = document.createElement("span");
     time.className = "timeline-time";
-    time.textContent = formatLocalizedTime(event.time);
+    time.textContent = currentLanguage === "km" ? event.timeKm || formatLocalizedTime(event.time) : event.time;
     const title = document.createElement("h3");
     title.textContent = currentLanguage === "km" ? event.titleKm || event.khmer || event.title : event.title;
     const khmer = document.createElement("span");
     khmer.className = "timeline-khmer";
     khmer.lang = "km";
     khmer.textContent = event.khmer;
-    const description = document.createElement("p");
-    description.textContent = currentLanguage === "km" ? event.descriptionKm || event.description : event.description;
-    copy.append(time, title, khmer, description);
+    copy.append(time, title);
+    if (currentLanguage === "km") copy.append(khmer);
+    const descriptionText = currentLanguage === "km" ? event.descriptionKm : event.description;
+    if (descriptionText) {
+      const description = document.createElement("p");
+      description.textContent = descriptionText;
+      copy.append(description);
+    }
     item.append(icon, copy);
-    return item;
-  }));
+    elements.push(item);
+  });
+
+  list.replaceChildren(...elements);
   if (revealObserver) {
     list.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
   }
