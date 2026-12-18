@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef4ed">
+  <meta name="description" content="A Khmer wedding invitation for Vannet and Maly, December 28, 2026.">
+  <title>Vannet &amp; Maly — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Moul&family=Noto+Serif+Khmer:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="opening-cover" id="opening-cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
+    <span class="cover-bloom cover-bloom--top" aria-hidden="true"></span>
+    <span class="cover-bloom cover-bloom--bottom" aria-hidden="true"></span>
+    <div class="cover-frame">
+      <div class="cover-ornament cover-ornament--top" aria-hidden="true">❦</div>
+      <p class="eyebrow" data-en="YOU HAVE AN INVITATION" data-km="សូមគោរពអញ្ជើញ">YOU HAVE AN INVITATION</p>
+      <p class="cover-khmer" lang="km">សិរីមង្គលអាពាហ៍ពិពាហ៍</p>
+      <p class="cover-from" data-en="from" data-km="ពី">from</p>
+      <h1 id="cover-title"><span data-bind="brideName">Maly</span><span class="ampersand">&amp;</span><span data-bind="groomName">Vannet</span></h1>
+      <p class="cover-date" data-bind="dateLong">Monday, 28 December 2026</p>
+      <div class="cover-envelope" aria-hidden="true">
+        <svg class="cover-envelope-art" viewBox="0 0 320 220" focusable="false">
+          <defs>
+            <linearGradient id="envelope-paper" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#fffefa"></stop>
+              <stop offset="1" stop-color="#eee9dd"></stop>
+            </linearGradient>
+            <linearGradient id="envelope-flap" x1="0" y1="0" x2="0.8" y2="1">
+              <stop stop-color="#fffefa"></stop>
+              <stop offset="1" stop-color="#f0eadf"></stop>
+            </linearGradient>
+          </defs>
+          <rect x="3" y="3" width="314" height="214" rx="5" fill="url(#envelope-paper)" stroke="#d1c8b7" stroke-width="2"></rect>
+          <rect x="12" y="12" width="296" height="196" rx="3" fill="none" stroke="#e1d9ca"></rect>
+          <path d="M8 43 160 150 312 43M8 212l111-94m193 94-111-94" fill="none" stroke="#c9c0b1" stroke-width="1.5"></path>
+          <path d="M15 45Q160 20 305 45l-27 48q-118 45-236 0Z" fill="url(#envelope-flap)" stroke="#d1c8b7" stroke-width="1.5"></path>
+          <path d="M31 83q129 42 258 0M40 89q120 38 240 0" fill="none" stroke="#d8cdbb" stroke-width="1"></path>
+          <path d="M48 82q6-10 12 0t12 0m18 7q6-10 12 0t12 0m18 6q6-10 12 0t12 0m18 0q6-10 12 0t12 0m18-6q6-10 12 0t12 0m18-7q6-10 12 0t12 0m18-8q6-10 12 0t12 0" fill="none" stroke="#c5b69d" stroke-width="1.2"></path>
+          <path d="M25 25h23m-23 0v18m270-18h-23m23 0v18M25 195h23m-23 0v-18m270 18h-23m23 0v-18" fill="none" stroke="#c5b69d" stroke-width="1.2"></path>
+        </svg>
+        <span class="cover-envelope-seal"><span>M<i>&amp;</i>V</span></span>
+      </div>
+      <button class="button button--gold cover-button" id="open-invitation" type="button">
+        <span data-en="Click to open" data-km="បើកសំបុត្រអញ្ជើញ">Click to open</span>
+        <span class="button-arrow" aria-hidden="true">↗</span>
+      </button>
+      <p class="cover-note" data-en="With love, from our families" data-km="ដោយក្តីស្រឡាញ់ ពីក្រុមគ្រួសារយើងខ្ញុំ">With love, from our families</p>
+      <div class="cover-ornament cover-ornament--bottom" aria-hidden="true">❦</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Vannet and Maly, home">
+      <span class="wordmark-mark">V<span>&amp;</span>M</span>
+      <span class="wordmark-caption">28 · 12 · 26</span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#story" data-en="Our story" data-km="រឿងរបស់យើង">Our story</a>
+      <a href="#schedule" data-en="The celebration" data-km="កម្មវិធីមង្គលការ">The celebration</a>
+      <a href="#gallery" data-en="Gallery" data-km="រូបថត">Gallery</a>
+      <a href="#location" data-en="Location" data-km="ទីតាំង">Location</a>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">ខ្មែរ <span>/</span> EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/images/couple.jpg" alt="" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="hero-khmer" lang="km">សូមគោរពអញ្ជើញចូលរួមអបអរសាទរ</p>
+        <p class="eyebrow eyebrow--light" data-en="TO CELEBRATE OUR WEDDING" data-km="ចូលរួមអបអរសាទរពិធីមង្គលការ">TO CELEBRATE OUR WEDDING</p>
+        <h2 class="hero-names" id="hero-title"><span data-bind="brideName">Maly</span><span class="hero-ampersand">&amp;</span><span data-bind="groomName">Vannet</span></h2>
+        <div class="hero-rule"><span>✦</span></div>
+        <p class="hero-date" data-bind="dateLong">Monday, 28 December 2026</p>
+        <p class="hero-time"><span data-en="Ceremony begins at" data-km="ពិធីចាប់ផ្ដើមនៅម៉ោង">Ceremony begins at</span> <span data-bind="time">5:00 PM</span></p>
+        <a class="scroll-cue" href="#story"><span data-en="Scroll to explore" data-km="រំកិលចុះក្រោម">Scroll to explore</span><span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="hero-side-note" aria-hidden="true">A DAY TO REMEMBER · CAMBODIA</span>
+      <div class="hero-frame" aria-hidden="true"></div>
+    </section>
+
+    <section class="invitation section-pad" id="story">
+      <div class="section-shell invitation-card reveal">
+        <div class="invitation-border" aria-hidden="true"></div>
+        <p class="eyebrow" data-en="WITH THE BLESSING OF OUR FAMILIES" data-km="ដោយមានការអនុញ្ញាត និងពរជ័យពីក្រុមគ្រួសារ">WITH THE BLESSING OF OUR FAMILIES</p>
+        <p class="invitation-khmer" lang="km">សូមគោរពអញ្ជើញ លោកអ្នក និងក្រុមគ្រួសារ<br>ចូលរួមជាអធិបតីក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ</p>
+        <p class="invitation-english" data-en="Together with our families, we joyfully invite you to share in the celebration of our marriage." data-km="យើងខ្ញុំមានសេចក្តីសោមនស្សរីករាយ សូមគោរពអញ្ជើញលោកអ្នក ចូលរួមក្នុងពិធីមង្គលការរបស់យើងខ្ញុំ។">Together with our families, we joyfully invite you to share in the celebration of our marriage.</p>
+        <div class="couple-names">
+          <div class="family-name">
+            <span class="family-label" data-en="THE BRIDE" data-km="កូនស្រី">THE BRIDE</span>
+            <span class="family-value" data-bind="brideName">Maly</span>
+            <span class="family-parents" data-bind="brideParents" data-optional></span>
+          </div>
+          <span class="name-divider" aria-hidden="true">❦</span>
+          <div class="family-name">
+            <span class="family-label" data-en="THE GROOM" data-km="កូនប្រុស">THE GROOM</span>
+            <span class="family-value" data-bind="groomName">Vannet</span>
+            <span class="family-parents" data-bind="groomParents" data-optional></span>
+          </div>
+        </div>
+        <div class="gold-divider"><span>✦</span></div>
+        <p class="invitation-closing" data-en="Your presence and blessings would mean the world to us." data-km="វត្តមាន និងពរជ័យរបស់លោកអ្នក គឺជាកិត្តិយសដ៏ធំធេងសម្រាប់យើងខ្ញុំ។">Your presence and blessings would mean the world to us.</p>
+        <p class="invitation-signature" lang="km">សូមអរគុណដោយក្តីគោរព និងស្រឡាញ់</p>
+      </div>
+    </section>
+
+    <section class="couple section-pad" aria-labelledby="couple-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="TWO HEARTS, ONE PROMISE" data-km="ដួងចិត្តពីរ សន្យាតែមួយ">TWO HEARTS, ONE PROMISE</p>
+          <h2 id="couple-title" data-en="The couple" data-km="គូស្វាមីភរិយា">The couple</h2>
+          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
+        </div>
+        <div class="couple-grid">
+          <article class="person-card person-card--bride reveal">
+            <div class="portrait-frame">
+              <span class="portrait-number">01</span>
+              <img src="assets/images/portraits/bride.jpg" alt="Maly in her wedding dress" loading="lazy">
+              <span class="portrait-flower" aria-hidden="true">✿</span>
+            </div>
+            <p class="eyebrow" data-en="THE BRIDE" data-km="កូនស្រី">THE BRIDE</p>
+            <h3 data-bind="brideName">Maly</h3>
+            <p data-en="Grace, kindness, and a heart that makes every place feel like home." data-km="ភាពទន់ភ្លន់ ចិត្តសប្បុរស និងស្នាមញញឹមដ៏កក់ក្តៅ។">Grace, kindness, and a heart that makes every place feel like home.</p>
+          </article>
+          <div class="couple-center-mark reveal" aria-hidden="true"><span>V</span><i>&amp;</i><span>M</span></div>
+          <article class="person-card person-card--groom reveal">
+            <div class="portrait-frame">
+              <span class="portrait-number">02</span>
+              <img src="assets/images/portraits/groom.jpg" alt="Vannet in his wedding suit" loading="lazy">
+              <span class="portrait-flower" aria-hidden="true">✿</span>
+            </div>
+            <p class="eyebrow" data-en="THE GROOM" data-km="កូនប្រុស">THE GROOM</p>
+            <h3 data-bind="groomName">Vannet</h3>
+            <p data-en="A steady hand, a generous spirit, and the one who makes her laugh." data-km="ភាពកក់ក្តៅ ស្មោះត្រង់ និងជាមនុស្សដែលតែងតែធ្វើឱ្យនាងញញឹម។">A steady hand, a generous spirit, and the one who makes her laugh.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="date-band" id="celebration" aria-labelledby="date-title">
+      <div class="date-band-image" aria-hidden="true"></div>
+      <div class="date-band-inner reveal">
+        <p class="eyebrow eyebrow--light" data-en="PLEASE SAVE THE DATE" data-km="សូមអញ្ជើញចូលរួម">PLEASE SAVE THE DATE</p>
+        <h2 id="date-title" data-bind="dateDay">Monday</h2>
+        <p class="date-band-date" data-bind="dateLong">Monday, 28 December 2026</p>
+        <p class="date-band-time"><span data-bind="time">5:00 PM</span><span class="date-dot">·</span><span data-bind="venue">Bride’s family home</span></p>
+        <div class="countdown" aria-label="Countdown to the wedding">
+          <div><span class="count-value" id="count-days">000</span><span class="count-label" data-en="days" data-km="ថ្ងៃ">days</span></div>
+          <span class="count-separator">:</span>
+          <div><span class="count-value" id="count-hours">00</span><span class="count-label" data-en="hours" data-km="ម៉ោង">hours</span></div>
+          <span class="count-separator">:</span>
+          <div><span class="count-value" id="count-minutes">00</span><span class="count-label" data-en="minutes" data-km="នាទី">minutes</span></div>
+          <span class="count-separator">:</span>
+          <div><span class="count-value" id="count-seconds">00</span><span class="count-label" data-en="seconds" data-km="វិនាទី">seconds</span></div>
+        </div>
+        <p class="countdown-message" id="countdown-message" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="schedule section-pad" id="schedule" aria-labelledby="schedule-title">
+      <div class="section-shell schedule-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="A DAY OF TRADITION & JOY" data-km="ថ្ងៃនៃប្រពៃណី និងសេចក្តីរីករាយ">A DAY OF TRADITION &amp; JOY</p>
+          <h2 id="schedule-title" data-en="The ceremony" data-km="កម្មវិធីមង្គលការ">The ceremony</h2>
+          <p class="heading-intro" data-en="A few meaningful moments, shared with the people we love." data-km="ពេលវេលាដ៏មានន័យ ដែលចែករំលែកជាមួយមនុស្សជាទីស្រឡាញ់។">A few meaningful moments, shared with the people we love.</p>
+          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
+        </div>
+        <ol class="timeline" id="schedule-list" aria-label="Wedding ceremony schedule"></ol>
+        <p class="schedule-note" data-en="Times and ceremony details are customizable in js/script.js." data-km="សូមពិនិត្យម៉ោងពិធីក្នុងឯកសារ js/script.js។">Times and ceremony details are customizable in js/script.js.</p>
+      </div>
+    </section>
+
+    <section class="location section-pad" id="location" aria-labelledby="location-title">
+      <div class="section-shell location-grid">
+        <div class="location-copy reveal">
+          <p class="eyebrow" data-en="WE’LL BE WAITING FOR YOU" data-km="យើងខ្ញុំនឹងរង់ចាំស្វាគមន៍លោកអ្នក">WE’LL BE WAITING FOR YOU</p>
+          <h2 id="location-title" data-en="Find us" data-km="ទីតាំងពិធី">Find us</h2>
+          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
+          <p class="location-name" data-bind="venue">Bride’s family home</p>
+          <p class="location-address" data-bind="address">Please see the printed invitation’s location card for the route.</p>
+          <p class="location-hint" data-en="This is a Phnom Penh city overview. The family’s exact wedding location has not been pinned yet." data-km="នេះជាផែនទីទិដ្ឋភាពទូទៅនៃរាជធានីភ្នំពេញ។ ទីតាំងពិធីពិតប្រាកដមិនទាន់បានដាក់សញ្ញាសម្គាល់នៅឡើយទេ។">This is a Phnom Penh city overview. The family’s exact wedding location has not been pinned yet.</p>
+          <a class="button button--outline" id="directions-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            <span id="directions-label" data-en="Explore map" data-km="មើលផែនទី">Explore map</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="location-map reveal">
+          <div class="map-frame">
+            <iframe id="wedding-map" title="Map overview of Phnom Penh, Cambodia" src="https://www.openstreetmap.org/export/embed.html?bbox=104.8682,11.4964,104.9882,11.6164&amp;layer=mapnik" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <span class="map-stamp" aria-hidden="true">ភ្នំពេញ <span>·</span> PHNOM PENH</span>
+          </div>
+          <div class="map-caption"><span data-en="Phnom Penh · city overview" data-km="រាជធានីភ្នំពេញ · ទិដ្ឋភាពទូទៅ">Phnom Penh · city overview</span><span class="map-live-dot" aria-hidden="true"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="MOMENTS WE’LL KEEP" data-km="អនុស្សាវរីយ៍ដែលយើងនឹងរក្សាទុក">MOMENTS WE’LL KEEP</p>
+          <h2 id="gallery-title" data-en="A little of our story" data-km="រឿងរ៉ាវតូចៗរបស់យើង">A little of our story</h2>
+          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <p class="gallery-note" data-en="Tap any photograph to view the full frame." data-km="ចុចលើរូបថត ដើម្បីមើលរូបពេញ។">Tap any photograph to view the full frame.</p>
+      </div>
+    </section>
+
+    <section class="thank-you">
+      <div class="thank-you-image" aria-hidden="true"></div>
+      <div class="thank-you-content reveal">
+        <span class="thank-you-flower" aria-hidden="true">❧</span>
+        <p class="eyebrow eyebrow--light" data-en="UNTIL WE CELEBRATE TOGETHER" data-km="រង់ចាំថ្ងៃដែលយើងបានជួបជុំគ្នា">UNTIL WE CELEBRATE TOGETHER</p>
+        <h2 data-en="With love &amp; gratitude" data-km="ដោយក្តីស្រឡាញ់ និងដឹងគុណ">With love &amp; gratitude</h2>
+        <p class="thank-you-message" data-en="Thank you for being part of our lives and for sharing in the beginning of our next chapter." data-km="សូមអរគុណដែលបានចែករំលែកជីវិត និងចូលរួមក្នុងថ្ងៃដ៏មានន័យនេះជាមួយយើងខ្ញុំ។">Thank you for being part of our lives and for sharing in the beginning of our next chapter.</p>
+        <p class="thank-you-names"><span data-bind="brideName">Maly</span><span>&amp;</span><span data-bind="groomName">Vannet</span></p>
+        <p class="thank-you-date" data-bind="dateLong">Monday, 28 December 2026</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark wordmark--footer" href="#home" aria-label="Back to top">
+      <span class="wordmark-mark">V<span>&amp;</span>M</span>
+      <span class="wordmark-caption">MADE WITH LOVE</span>
+    </a>
+    <span class="footer-khmer" lang="km">សូមអរគុណ</span>
+    <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play wedding music">
+      <span class="music-icon" aria-hidden="true">♫</span><span id="music-label" data-en="Play music" data-km="ចាក់តន្ត្រី">Play music</span>
+    </button>
+    <audio id="background-music" loop preload="none"></audio>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Wedding photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo viewer">×</button>
+    <button class="lightbox-arrow lightbox-arrow--prev" id="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-image" src="assets/images/couple.jpg" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-arrow--next" id="lightbox-next" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-count" id="lightbox-count" aria-live="polite"></p>
+  </dialog>
+</body>
+</html>
