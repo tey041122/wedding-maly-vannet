@@ -1674,3 +1674,199 @@ body {
 @media (max-width: 560px) {
   .cover-frame h1 { font-size: clamp(36px, 10vw, 48px); }
 }
+
+/* Real Angkor Wat cover: photographic background, ivory veil, and Khmer geometry. */
+.opening-cover {
+  isolation: isolate;
+  padding: clamp(10px, 2.5vw, 24px);
+  background: #F8F6EF;
+}
+.opening-cover::before,
+.opening-cover::after,
+.cover-bloom,
+.cover-envelope,
+.cover-envelope-art,
+.cover-envelope-seal {
+  display: none !important;
+}
+.cover-angkor-photo {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 62%;
+  filter: saturate(.58) contrast(.88) sepia(.08);
+  transform: scale(1.01);
+  animation: angkor-cover-arrive 1.8s var(--motion-ease) both;
+}
+.cover-angkor-shade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(248, 246, 239, .82) 0%, rgba(248, 246, 239, .68) 28%, rgba(248, 246, 239, .66) 58%, rgba(248, 246, 239, .84) 100%),
+    linear-gradient(90deg, rgba(248, 246, 239, .28), rgba(232, 223, 206, .12) 50%, rgba(248, 246, 239, .28));
+  pointer-events: none;
+}
+.cover-frame {
+  width: min(100%, 520px);
+  min-height: min(860px, calc(100svh - clamp(20px, 5vw, 48px)));
+  justify-content: center;
+  padding: clamp(36px, 7vh, 70px) 28px clamp(38px, 6vh, 58px);
+  border: 1px solid rgba(200, 181, 140, .82);
+  outline: 1px solid rgba(200, 181, 140, .42);
+  outline-offset: -10px;
+  background: rgba(248, 246, 239, .12);
+  box-shadow: inset 0 0 0 1px rgba(248, 246, 239, .52), 0 18px 48px rgba(89, 108, 88, .12);
+  backdrop-filter: blur(1px);
+}
+.cover-frame::before,
+.cover-frame::after {
+  display: block;
+  width: 54px;
+  height: 54px;
+  border-color: #C8B58C;
+  border-width: 1px;
+  background:
+    linear-gradient(45deg, transparent 47%, rgba(200, 181, 140, .58) 48%, rgba(200, 181, 140, .58) 52%, transparent 53%);
+}
+.cover-frame::before { top: 18px; left: 18px; border-right: 0; border-bottom: 0; }
+.cover-frame::after { right: 18px; bottom: 18px; border-top: 0; border-left: 0; }
+.cover-khmer-ornament {
+  display: block;
+  color: #C8B58C;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1;
+  text-shadow: 0 1px 12px rgba(248, 246, 239, .9);
+}
+.cover-khmer-ornament--top { margin-bottom: 15px; }
+.cover-khmer-ornament--bottom {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.cover-frame .eyebrow {
+  margin: 0 0 10px;
+  color: #596C58;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .28em;
+}
+.cover-khmer {
+  margin: 0;
+  color: #596C58;
+  font-size: clamp(17px, 3.8vw, 21px);
+  line-height: 1.9;
+  text-shadow: 0 1px 14px rgba(248, 246, 239, .92);
+}
+.cover-from {
+  margin: 14px 0 2px;
+  color: #C69A96;
+  font-family: var(--script);
+  font-size: clamp(25px, 6vw, 34px);
+  line-height: 1;
+  text-shadow: 0 1px 12px rgba(248, 246, 239, .95);
+}
+.cover-frame h1 {
+  display: block;
+  width: min(100%, 450px);
+  margin: 8px auto 0;
+  padding: 9px 10px;
+  border: 0;
+  border-top: 1px solid rgba(200, 181, 140, .72);
+  border-bottom: 1px solid rgba(200, 181, 140, .72);
+  outline: 0;
+  color: #596C58;
+  font-family: var(--script);
+  font-size: clamp(34px, 8.2vw, 62px);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.08;
+  text-transform: none;
+  text-shadow: 0 2px 16px rgba(248, 246, 239, .96);
+}
+.cover-frame h1::before,
+.cover-frame h1::after { display: none; }
+.cover-frame .ampersand { color: #C69A96; }
+.cover-date {
+  margin: 14px 0 0;
+  padding: 0;
+  border: 0;
+  color: #596C58;
+  font-size: clamp(14px, 3.5vw, 18px);
+  letter-spacing: .1em;
+  text-shadow: 0 1px 12px rgba(248, 246, 239, .96);
+}
+.cover-button {
+  min-height: 46px;
+  margin-top: clamp(24px, 5vh, 42px);
+  padding: 10px 24px;
+  border: 1px solid rgba(200, 181, 140, .95);
+  border-radius: 0;
+  color: #596C58;
+  background: rgba(248, 246, 239, .82);
+  box-shadow: 0 8px 24px rgba(89, 108, 88, .1);
+  backdrop-filter: blur(8px);
+}
+.cover-button::after { display: none; }
+.cover-button:hover { color: #596C58; background: #F8F6EF; }
+.cover-note {
+  margin: 10px 0 0;
+  color: #596C58;
+  font-size: 15px;
+  text-shadow: 0 1px 12px rgba(248, 246, 239, .96);
+}
+.opening-cover.is-opening .cover-angkor-photo {
+  transform: scale(1.045);
+  transition: transform 1s var(--motion-ease), opacity .8s ease;
+  opacity: 0;
+}
+.opening-cover.is-opening .cover-frame {
+  transform: translateY(-8px) scale(.985);
+  transition: transform .8s var(--motion-ease), opacity .8s ease;
+  opacity: 0;
+}
+
+@keyframes angkor-cover-arrive {
+  from { opacity: 0; transform: scale(1.07); }
+  to { opacity: 1; transform: scale(1.01); }
+}
+
+@media (max-width: 560px) {
+  .opening-cover { padding: 10px; }
+  .cover-frame {
+    min-height: calc(100svh - 20px);
+    padding: 32px 18px 38px;
+  }
+  .cover-frame::before,
+  .cover-frame::after { width: 42px; height: 42px; }
+  .cover-frame::before { top: 14px; left: 14px; }
+  .cover-frame::after { right: 14px; bottom: 14px; }
+  .cover-khmer-ornament--bottom { bottom: 21px; }
+  .cover-frame .eyebrow { font-size: 8px; letter-spacing: .21em; }
+  .cover-khmer { font-size: 16px; }
+  .cover-from { margin-top: 11px; font-size: 28px; }
+  .cover-frame h1 { font-size: clamp(32px, 8.2vw, 42px); }
+  .cover-date { font-size: 13px; letter-spacing: .06em; }
+  .cover-button { margin-top: 28px; }
+  .cover-note { font-size: 14px; }
+}
+
+@media (max-height: 650px) {
+  .cover-frame { padding-top: 24px; padding-bottom: 28px; }
+  .cover-khmer-ornament--top { margin-bottom: 7px; }
+  .cover-from { margin-top: 7px; }
+  .cover-frame h1 { margin-top: 5px; font-size: clamp(38px, 10vw, 54px); }
+  .cover-date { margin-top: 8px; }
+  .cover-button { margin-top: 16px; }
+  .cover-note { margin-top: 7px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-angkor-photo { animation: none; }
+}

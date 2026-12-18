@@ -2,7 +2,11 @@
 
 A bilingual, responsive Cambodian wedding invitation made with plain HTML, CSS, and vanilla JavaScript. Open `index.html` directly in a modern browser; no build step, server, framework, or database is required.
 
-The invitation includes a cinematic envelope opening, ambient hero movement, staggered scroll reveals, an animated ceremony timeline, and a subtle scroll-progress line. Motion respects the device's reduced-motion preference.
+The invitation includes a premium Angkor Wat cover, ambient hero movement, staggered scroll reveals, an animated two-day ceremony timeline, and a subtle scroll-progress line. Motion respects the device's reduced-motion preference.
+
+## Cover photograph
+
+`assets/images/angkor-wat-sunrise.jpg` is a real photograph of Angkor Wat and the surrounding moat at sunrise. Photograph by [Christophe95](https://commons.wikimedia.org/wiki/User:Christophe95), used from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat_at_sunrise_1.jpg) under the Creative Commons Attribution-ShareAlike 4.0 license.
 
 ## Wedding details
 
