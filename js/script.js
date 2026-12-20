@@ -358,7 +358,7 @@ function renderGallery() {
   const grid = document.getElementById("gallery-grid");
   grid.replaceChildren(...WEDDING.gallery.map((photo, index) => {
     const button = document.createElement("button");
-    button.className = "gallery-item reveal";
+    button.className = "gallery-item is-loading reveal";
     button.type = "button";
     button.dataset.orientation = photo.orientation;
     const alt = currentLanguage === "km" ? photo.altKm || photo.alt : photo.alt;
@@ -371,10 +371,27 @@ function renderGallery() {
     image.loading = "lazy";
     image.decoding = "async";
 
+    const markLoaded = () => {
+      button.classList.remove("is-loading");
+      button.classList.add("is-loaded");
+    };
+    const markError = () => {
+      button.classList.remove("is-loading");
+      button.classList.add("is-error");
+    };
+    image.addEventListener("load", markLoaded, { once: true });
+    image.addEventListener("error", markError, { once: true });
+
     const caption = document.createElement("span");
+    caption.className = "gallery-index";
     caption.setAttribute("aria-hidden", "true");
     caption.textContent = `${String(index + 1).padStart(2, "0")} / ${String(WEDDING.gallery.length).padStart(2, "0")}`;
     button.append(image, caption);
+
+    if (image.complete) {
+      if (image.naturalWidth > 0) markLoaded();
+      else markError();
+    }
     return button;
   }));
   if (revealObserver) {
