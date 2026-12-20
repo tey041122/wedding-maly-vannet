@@ -318,7 +318,6 @@ function renderSchedule() {
 
     const item = document.createElement("li");
     item.className = `timeline-item timeline-item--${dayEventIndex % 2 === 0 ? "left" : "right"} reveal`;
-    item.style.gridColumn = dayEventIndex % 2 === 0 ? "1" : "2";
     dayEventIndex += 1;
 
     const icon = document.createElement("span");
@@ -338,7 +337,7 @@ function renderSchedule() {
     khmer.lang = "km";
     khmer.textContent = event.khmer;
     copy.append(time, title);
-    if (currentLanguage === "km") copy.append(khmer);
+    if (currentLanguage === "km" && event.khmer && event.khmer !== title.textContent) copy.append(khmer);
     const descriptionText = currentLanguage === "km" ? event.descriptionKm : event.description;
     if (descriptionText) {
       const description = document.createElement("p");
