@@ -2076,26 +2076,26 @@ body {
   animation: sun-halo-pulse 7s ease-in-out infinite alternate;
 }
 
-/* Swaying botanical white-jasmine & sage bouquets */
+/* Swaying hand-painted watercolor jasmine & sage corner bouquets */
 .cover-botanical {
   position: absolute;
   z-index: 1;
-  width: clamp(190px, 34vw, 370px);
+  width: clamp(220px, 34vw, 430px);
   height: auto;
   pointer-events: none;
-  opacity: .9;
-  filter: drop-shadow(0 12px 24px rgba(62, 87, 69, .12));
+  opacity: .94;
+  mix-blend-mode: multiply;
   will-change: transform;
 }
 .cover-botanical--tr {
-  top: -36px;
-  right: -46px;
+  top: -12px;
+  right: -14px;
   transform-origin: top right;
   animation: botanical-sway-tr 9s ease-in-out infinite alternate;
 }
 .cover-botanical--bl {
-  bottom: -48px;
-  left: -52px;
+  bottom: -14px;
+  left: -14px;
   transform-origin: bottom left;
   transform: rotate(180deg);
   animation: botanical-sway-bl 10.5s ease-in-out infinite alternate;
@@ -2748,11 +2748,11 @@ body {
     height: 100%;
   }
   .cover-botanical {
-    width: 180px;
-    opacity: .68;
+    width: clamp(175px, 50vw, 230px);
+    opacity: .84;
   }
-  .cover-botanical--tr { top: -28px; right: -42px; }
-  .cover-botanical--bl { bottom: -36px; left: -44px; }
+  .cover-botanical--tr { top: -8px; right: -10px; }
+  .cover-botanical--bl { bottom: -10px; left: -10px; }
   .cover-chimes {
     right: 18px;
     gap: 11px;
