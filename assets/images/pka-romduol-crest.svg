@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 148" fill="none">
+  <defs>
+    <!-- Soft creamy butter-gold watercolor gradients for outer & inner Pka Romduol petals -->
+    <radialGradient id="pr-outer-petal" cx="50%" cy="82%" r="86%">
+      <stop offset="0%" stop-color="#c99b44"/>
+      <stop offset="28%" stop-color="#e7cb82"/>
+      <stop offset="68%" stop-color="#f6ebc4"/>
+      <stop offset="100%" stop-color="#fcf8e8"/>
+    </radialGradient>
+    <radialGradient id="pr-outer-shade" cx="50%" cy="22%" r="72%">
+      <stop offset="0%" stop-color="#fffdf4" stop-opacity=".75"/>
+      <stop offset="55%" stop-color="#ebd28c" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#a8792e" stop-opacity=".28"/>
+    </radialGradient>
+    <radialGradient id="pr-inner-petal" cx="50%" cy="86%" r="84%">
+      <stop offset="0%" stop-color="#ba8833"/>
+      <stop offset="32%" stop-color="#dfbd6c"/>
+      <stop offset="72%" stop-color="#f2e2ad"/>
+      <stop offset="100%" stop-color="#fbf4d8"/>
+    </radialGradient>
+    <radialGradient id="pr-center" cx="46%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#f9e39d"/>
+      <stop offset="52%" stop-color="#c8943a"/>
+      <stop offset="100%" stop-color="#8b5e1e"/>
+    </radialGradient>
+    <linearGradient id="pr-leaf-l" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#6f8769"/>
+      <stop offset="58%" stop-color="#96ac90"/>
+      <stop offset="100%" stop-color="#bacab5"/>
+    </linearGradient>
+    <linearGradient id="pr-leaf-r" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6f8769"/>
+      <stop offset="58%" stop-color="#96ac90"/>
+      <stop offset="100%" stop-color="#bacab5"/>
+    </linearGradient>
+    <linearGradient id="pr-leaf-sub" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#7c9376"/>
+      <stop offset="100%" stop-color="#c1cfc0"/>
+    </linearGradient>
+    <linearGradient id="pr-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8944f" stop-opacity=".62"/>
+      <stop offset="100%" stop-color="#9a7230" stop-opacity=".78"/>
+    </linearGradient>
+
+    <!-- Single broad, softly fleshy outer Pka Romduol petal pointing upward from (0,0) -->
+    <g id="outer-petal">
+      <path d="M0 0 C-15 -7 -25 -22 -22 -38 C-19 -51 -8 -57 0 -64 C8 -57 19 -51 22 -38 C25 -22 15 -7 0 0Z" fill="url(#pr-outer-petal)" stroke="url(#pr-stroke)" stroke-width="1.05" stroke-linejoin="round"/>
+      <!-- Soft concave inner shadow & center ridge for fleshy sculpted look -->
+      <path d="M0 -3 C-10 -10 -16 -24 -14 -37 C-12 -47 -5 -52 0 -58 C5 -52 12 -47 14 -37 C16 -24 10 -10 0 -3Z" fill="url(#pr-outer-shade)"/>
+      <path d="M0 -5 C-2 -18 -2 -34 0 -54" stroke="#b98e43" stroke-opacity=".34" stroke-width=".9" stroke-linecap="round"/>
+      <path d="M-2 -12 C-8 -21 -12 -30 -11 -40 M2 -12 C8 -21 12 -30 11 -40" stroke="#c79e52" stroke-opacity=".22" stroke-width=".75" stroke-linecap="round"/>
+      <!-- Delicate warm ivory rim highlight along upper edges -->
+      <path d="M-19 -36 C-16 -48 -7 -54 0 -60 C7 -54 16 -48 19 -36" stroke="#fffef7" stroke-opacity=".75" stroke-width=".9" stroke-linecap="round"/>
+    </g>
+
+    <!-- Slightly smaller, cupped inner Pka Romduol petal pointing upward from (0,0) -->
+    <g id="inner-petal">
+      <path d="M0 0 C-12 -5 -19 -17 -17 -30 C-15 -40 -6 -45 0 -51 C6 -45 15 -40 17 -30 C19 -17 12 -5 0 0Z" fill="url(#pr-inner-petal)" stroke="url(#pr-stroke)" stroke-width="1.05" stroke-linejoin="round"/>
+      <path d="M0 -2 C-8 -7 -12 -18 -11 -29 C-9 -37 -4 -41 0 -46 C4 -41 9 -37 11 -29 C12 -18 8 -7 0 -2Z" fill="#fffaf0" fill-opacity=".28"/>
+      <path d="M0 -4 C-1 -15 -1 -28 0 -43" stroke="#a6792c" stroke-opacity=".36" stroke-width=".85" stroke-linecap="round"/>
+      <path d="M-13 -28 C-11 -37 -5 -42 0 -47 C5 -42 11 -37 13 -28" stroke="#fffdf3" stroke-opacity=".7" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Subtle grounded soft aura under the crest -->
+  <ellipse cx="100" cy="82" rx="68" ry="44" fill="#eedaa0" opacity=".16"/>
+
+  <!-- Graceful muted sage-olive botanical leaves tucked beneath the Pka Romduol -->
+  <g stroke="#5e7659" stroke-opacity=".55" stroke-width=".85" stroke-linejoin="round">
+    <!-- Left main slender leaf -->
+    <path d="M88 86 C64 84 40 94 21 112 C42 113 68 106 88 92 Z" fill="url(#pr-leaf-l)"/>
+    <path d="M85 89 C63 92 44 100 26 110" stroke="#536b4e" stroke-opacity=".48" stroke-width=".8" stroke-linecap="round"/>
+    <!-- Left tiny secondary leaf -->
+    <path d="M90 92 C72 103 57 118 47 133 C64 128 80 116 93 97 Z" fill="url(#pr-leaf-sub)" opacity=".88"/>
+    <path d="M90 95 C75 107 62 119 52 130" stroke="#536b4e" stroke-opacity=".38" stroke-width=".7" stroke-linecap="round"/>
+
+    <!-- Right main slender leaf -->
+    <path d="M112 86 C136 84 160 94 179 112 C158 113 132 106 112 92 Z" fill="url(#pr-leaf-r)"/>
+    <path d="M115 89 C137 92 156 100 174 110" stroke="#536b4e" stroke-opacity=".48" stroke-width=".8" stroke-linecap="round"/>
+    <!-- Right tiny secondary leaf -->
+    <path d="M110 92 C128 103 143 118 153 133 C136 128 120 116 107 97 Z" fill="url(#pr-leaf-sub)" opacity=".88"/>
+    <path d="M110 95 C125 107 138 119 148 130" stroke="#536b4e" stroke-opacity=".38" stroke-width=".7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Subtle tiny golden buds flanking the leaves -->
+  <g stroke="#a37a32" stroke-opacity=".62" stroke-width=".7">
+    <path d="M74 96 C66 90 58 84 52 76" stroke="#6f8769" stroke-opacity=".65" stroke-width=".85" stroke-linecap="round"/>
+    <ellipse cx="49" cy="73" rx="3.4" ry="5.2" transform="rotate(-38 49 73)" fill="#f3e2ac"/>
+    <path d="M126 96 C134 90 142 84 148 76" stroke="#6f8769" stroke-opacity=".65" stroke-width=".85" stroke-linecap="round"/>
+    <ellipse cx="151" cy="73" rx="3.4" ry="5.2" transform="rotate(38 151 73)" fill="#f3e2ac"/>
+  </g>
+
+  <!-- Pka Romduol (ផ្ការំដួល) 6-petal two-tier blossom centered at (100, 74) -->
+  <g transform="translate(100 74)">
+    <!-- Outer tier: 3 larger fleshy petals at 0°, 120°, 240° -->
+    <use href="#outer-petal" transform="rotate(0) translate(0 -2)"/>
+    <use href="#outer-petal" transform="rotate(120) translate(0 -2)"/>
+    <use href="#outer-petal" transform="rotate(240) translate(0 -2)"/>
+
+    <!-- Inner tier: 3 smaller cupped petals alternating at 60°, 180°, 300° -->
+    <use href="#inner-petal" transform="rotate(60) translate(0 -1)"/>
+    <use href="#inner-petal" transform="rotate(180) translate(0 -1)"/>
+    <use href="#inner-petal" transform="rotate(300) translate(0 -1)"/>
+
+    <!-- Warm honey-gold domed stamen center characteristic of Pka Romduol -->
+    <circle r="11.5" fill="#9c6c23" fill-opacity=".2"/>
+    <circle r="8.6" fill="url(#pr-center)" stroke="#8b5e1e" stroke-opacity=".55" stroke-width=".75"/>
+    <g fill="#fff5cc" fill-opacity=".85">
+      <circle cx="0" cy="-4.6" r="1"/>
+      <circle cx="3.8" cy="-2.2" r=".95"/>
+      <circle cx="3.8" cy="2.2" r="1"/>
+      <circle cx="0" cy="4.6" r=".9"/>
+      <circle cx="-3.8" cy="2.2" r="1"/>
+      <circle cx="-3.8" cy="-2.2" r=".95"/>
+      <circle cx="0" cy="0" r="1.25" fill="#ffe794"/>
+    </g>
+  </g>
+</svg>
