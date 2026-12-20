@@ -2389,7 +2389,7 @@ body {
   margin: 0;
   padding: .18em .14em;
   font-family: var(--khmer);
-  font-size: clamp(18px, 4.4cqw, 30px);
+  font-size: clamp(21px, 5cqw, 34px);
   line-height: 1.85;
   letter-spacing: 0;
   background: linear-gradient(
@@ -2783,12 +2783,57 @@ body {
 }
 
 /* =========================================================
+   Global Khmer Readability (applies in BOTH EN and KM modes)
+   Use crisp Noto Serif Khmer and larger sizes so Khmer text
+   is always comfortable to read on mobile phones and desktop.
+   ========================================================= */
+.hero-khmer {
+  font-family: var(--khmer-body);
+  font-size: clamp(19px, 4.8vw, 28px);
+  font-weight: 600;
+  line-height: 1.8;
+  letter-spacing: 0 !important;
+  margin-bottom: 14px;
+}
+
+.invitation-khmer {
+  font-family: var(--khmer-body);
+  font-size: clamp(19px, 4.6vw, 27px);
+  font-weight: 600;
+  line-height: 2;
+  letter-spacing: 0 !important;
+}
+
+.invitation-signature {
+  font-family: var(--khmer-body);
+  font-size: clamp(15px, 3.6vw, 18px);
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: 0 !important;
+}
+
+.timeline-khmer {
+  font-family: var(--khmer-body);
+  font-size: clamp(15px, 3.8vw, 18px);
+  line-height: 1.75;
+  letter-spacing: 0 !important;
+}
+
+.footer-khmer {
+  font-family: var(--khmer-body);
+  font-size: clamp(15px, 3.8vw, 18px);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0 !important;
+}
+
+/* =========================================================
    Khmer Language Typography & Mobile Responsiveness
    Use readable Noto Serif Khmer for body/UI and zero letter-spacing
    so Khmer vowels and subscripts render cleanly on mobile phones.
    ========================================================= */
 html[lang="km"] {
-  font-size: 15px;
+  font-size: 16px;
 }
 
 html[lang="km"] body {
@@ -2832,70 +2877,72 @@ html[lang="km"] .music-toggle {
 /* Reserve Moul display font only for ceremonial title accents */
 html[lang="km"] .cover-khmer {
   font-family: var(--khmer);
-  font-size: clamp(14px, 4.1cqw, 20px);
+  font-size: clamp(20px, 4.8cqw, 32px);
   line-height: 1.85;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .eyebrow {
-  font-size: clamp(10.5px, 2.7vw, 12.5px);
-  font-weight: 500;
+  font-size: clamp(13px, 3.2vw, 15.5px);
+  font-weight: 600;
   line-height: 1.8;
 }
 
 html[lang="km"] .cover-frame .eyebrow {
-  font-size: clamp(9.5px, 2.5cqw, 11.5px);
+  font-size: clamp(12.5px, 3cqw, 14.5px);
   line-height: 1.75;
 }
 
 html[lang="km"] .cover-from {
-  font-size: clamp(14px, 3.8cqw, 17px);
+  font-size: clamp(16px, 4vw, 19px);
   line-height: 1.6;
 }
 
 html[lang="km"] .cover-date {
-  font-size: clamp(11.5px, 3cqw, 14.5px);
+  font-size: clamp(14.5px, 3.5vw, 18px);
   line-height: 1.75;
 }
 
 html[lang="km"] .cover-open-btn {
   font-family: var(--khmer-body);
-  font-size: 13.5px;
+  font-size: 16px;
+  font-weight: 600;
   letter-spacing: 0 !important;
   text-transform: none !important;
 }
 
 html[lang="km"] .cover-note {
-  font-size: clamp(11.5px, 3cqw, 13.5px);
+  font-size: clamp(14px, 3.4vw, 16px);
   line-height: 1.75;
 }
 
 html[lang="km"] .site-nav a,
 html[lang="km"] .language-toggle {
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.65;
 }
 
 html[lang="km"] .hero-khmer {
   font-family: var(--khmer-body);
-  font-size: clamp(15px, 3.8vw, 20px);
+  font-size: clamp(20px, 5vw, 30px);
   font-weight: 600;
-  line-height: 1.85;
+  line-height: 1.8;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .hero-date {
-  font-size: clamp(15px, 4vw, 22px);
+  font-size: clamp(18px, 4.4vw, 24px);
+  font-weight: 500;
   line-height: 1.8;
 }
 
 html[lang="km"] .hero-time {
-  font-size: clamp(12px, 3.2vw, 14px);
+  font-size: clamp(14.5px, 3.8vw, 17px);
   line-height: 1.8;
 }
 
 html[lang="km"] .scroll-cue {
-  font-size: 11px;
+  font-size: 13.5px;
   line-height: 1.6;
 }
 
@@ -2903,7 +2950,7 @@ html[lang="km"] .scroll-cue {
 html[lang="km"] .section-heading h2,
 html[lang="km"] .location-copy h2 {
   font-family: var(--khmer-body);
-  font-size: clamp(24px, 6.2vw, 42px);
+  font-size: clamp(28px, 6.8vw, 44px);
   font-weight: 600;
   line-height: 1.65;
   letter-spacing: 0 !important;
@@ -2911,21 +2958,21 @@ html[lang="km"] .location-copy h2 {
 
 html[lang="km"] .date-band h2 {
   font-family: var(--khmer-body);
-  font-size: clamp(28px, 7.6vw, 52px);
+  font-size: clamp(30px, 7.8vw, 54px);
   font-weight: 600;
   line-height: 1.6;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .date-band-date {
-  font-size: clamp(15px, 4vw, 21px);
+  font-size: clamp(17.5px, 4.4vw, 23px);
   line-height: 1.8;
 }
 
 html[lang="km"] .date-band-time {
   flex-wrap: wrap;
   gap: 6px 10px;
-  font-size: clamp(12.5px, 3.3vw, 15px);
+  font-size: clamp(14.5px, 3.8vw, 17px);
   line-height: 1.75;
 }
 
@@ -2934,22 +2981,22 @@ html[lang="km"] .countdown {
 }
 
 html[lang="km"] .countdown > div {
-  min-width: clamp(50px, 14vw, 76px);
+  min-width: clamp(54px, 15vw, 80px);
 }
 
 html[lang="km"] .count-value {
-  font-size: clamp(26px, 6.5vw, 46px);
+  font-size: clamp(28px, 7vw, 48px);
   line-height: 1.3;
 }
 
 html[lang="km"] .count-label {
-  font-size: clamp(10.5px, 2.8vw, 13px);
+  font-size: clamp(13px, 3.3vw, 15px);
   line-height: 1.5;
 }
 
 html[lang="km"] .invitation-khmer {
   font-family: var(--khmer-body);
-  font-size: clamp(15.5px, 4vw, 22px);
+  font-size: clamp(19px, 4.6vw, 26px);
   font-weight: 600;
   line-height: 2;
 }
@@ -2963,76 +3010,78 @@ html[lang="km"] .gallery-note,
 html[lang="km"] .thank-you-message,
 html[lang="km"] .schedule-note {
   font-family: var(--khmer-body);
-  font-size: clamp(13.5px, 3.5vw, 16.5px);
+  font-size: clamp(15.5px, 4vw, 18.5px);
   font-style: normal;
   line-height: 1.9;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .family-label {
-  font-size: 11px;
+  font-size: 13.5px;
+  font-weight: 600;
   line-height: 1.6;
 }
 
 html[lang="km"] .person-card .eyebrow {
-  font-size: 11px;
+  font-size: 13.5px;
   line-height: 1.6;
 }
 
 html[lang="km"] .timeline-day-title {
-  font-size: clamp(13.5px, 3.5vw, 17px);
+  font-size: clamp(16px, 4vw, 19px);
+  font-weight: 600;
   line-height: 1.8;
 }
 
 html[lang="km"] .timeline-time {
-  font-size: clamp(11px, 3vw, 12.5px);
+  font-size: clamp(13.5px, 3.4vw, 15px);
   line-height: 1.65;
 }
 
 html[lang="km"] .timeline-copy h3 {
-  font-size: clamp(15px, 3.8vw, 19px);
+  font-size: clamp(16.5px, 4.2vw, 20px);
   font-weight: 600;
   line-height: 1.75;
 }
 
 html[lang="km"] .location-name {
   font-family: var(--khmer-body);
-  font-size: clamp(20px, 5vw, 28px);
+  font-size: clamp(22px, 5.4vw, 30px);
   font-weight: 600;
   line-height: 1.7;
 }
 
 html[lang="km"] .location-address {
-  font-size: clamp(13.5px, 3.5vw, 15.5px);
+  font-size: clamp(15.5px, 4vw, 18px);
   line-height: 1.85;
 }
 
 html[lang="km"] .button {
-  font-size: 12.5px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
 html[lang="km"] .thank-you-content h2 {
   font-family: var(--khmer-body);
-  font-size: clamp(24px, 6.4vw, 44px);
+  font-size: clamp(28px, 6.8vw, 46px);
   font-weight: 600;
   line-height: 1.65;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .thank-you-date {
-  font-size: clamp(12.5px, 3.3vw, 14.5px);
+  font-size: clamp(15px, 3.8vw, 17px);
   line-height: 1.8;
 }
 
 html[lang="km"] .footer-khmer {
   font-family: var(--khmer-body);
-  font-size: 13px;
+  font-size: 16px;
   letter-spacing: 0 !important;
 }
 
 html[lang="km"] .music-toggle {
-  font-size: 11px;
+  font-size: 13.5px;
   line-height: 1.5;
 }
 
@@ -3050,7 +3099,7 @@ html[lang="km"] .music-toggle {
     grid-column: 1 !important;
   }
   html[lang="km"] .timeline-copy h3 {
-    font-size: 15px;
+    font-size: 16.5px;
   }
   html[lang="km"] .timeline-icon {
     width: 48px;
@@ -3101,7 +3150,7 @@ html[lang="km"] .music-toggle {
     padding-top: 2px;
   }
   html[lang="km"] .map-caption {
-    font-size: 12.5px;
+    font-size: 14px;
     line-height: 1.6;
   }
 }
