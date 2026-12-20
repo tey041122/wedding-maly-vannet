@@ -8,7 +8,7 @@
   <title>Vannet &amp; Maly — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Moul&family=Noto+Serif+Khmer:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Moul&family=Noto+Serif+Khmer:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/script.js" defer></script>
 </head>
@@ -16,24 +16,27 @@
   <div class="page-grain" aria-hidden="true"></div>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <div class="opening-cover" id="opening-cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
-    <img class="cover-angkor-photo" src="assets/images/angkor-wat-sunrise.jpg" alt="Real photograph of Angkor Wat at sunrise" fetchpriority="high">
-    <div class="cover-angkor-shade" aria-hidden="true"></div>
     <div class="cover-frame">
-      <span class="cover-khmer-ornament cover-khmer-ornament--top" aria-hidden="true">❖</span>
-      <p class="eyebrow" data-en="YOU HAVE AN INVITATION" data-km="សូមគោរពអញ្ជើញ">YOU HAVE AN INVITATION</p>
-      <p class="cover-khmer" lang="km">សិរីមង្គលអាពាហ៍ពិពាហ៍</p>
-      <p class="cover-from" data-en="from" data-km="ពី">from</p>
-      <h1 id="cover-title"><span data-bind="brideName">Maly</span><span class="ampersand">&amp;</span><span data-bind="groomName">Vannet</span></h1>
-      <p class="cover-date" data-bind="dateLong">Monday, 28 December 2026</p>
-      <button class="button button--gold cover-button" id="open-invitation" type="button">
-        <svg class="cover-heart" viewBox="0 0 160 140" aria-hidden="true" focusable="false">
-          <path d="M80 128C68 117 24 88 12 56C1 27 20 8 47 12C64 14 74 27 80 38C86 27 96 14 113 12C140 8 159 27 148 56C136 88 92 117 80 128Z"></path>
-          <path class="cover-heart-line" d="M28 54C25 31 43 21 58 24C68 26 76 35 80 44C84 35 92 26 102 24C117 21 135 31 132 54"></path>
-        </svg>
-        <span class="cover-heart-label" data-en="Click to open" data-km="បើកសំបុត្រអញ្ជើញ">Click to open</span>
-      </button>
-      <p class="cover-note" data-en="With love, from our families" data-km="ដោយក្តីស្រឡាញ់ ពីក្រុមគ្រួសារយើងខ្ញុំ">With love, from our families</p>
-      <span class="cover-khmer-ornament cover-khmer-ornament--bottom" aria-hidden="true">❖</span>
+      <img class="cover-temple-background" src="assets/images/angkor-wat-sunset.png" alt="" fetchpriority="high">
+      <div class="cover-temple-veil" aria-hidden="true"></div>
+      <img class="cover-kbach-frame" src="assets/images/khmer-kbach-frame.svg" alt="" aria-hidden="true">
+      <div class="cover-content">
+        <span class="cover-khmer-ornament cover-khmer-ornament--top" aria-hidden="true">❖</span>
+        <p class="eyebrow" data-en="YOU HAVE AN INVITATION" data-km="សូមគោរពអញ្ជើញ">YOU HAVE AN INVITATION</p>
+        <p class="cover-khmer" lang="km">សិរីមង្គលអាពាហ៍ពិពាហ៍</p>
+        <p class="cover-from" data-en="from" data-km="ពី">from</p>
+        <h1 id="cover-title"><span data-bind="brideName">Maly</span><span class="ampersand">&amp;</span><span data-bind="groomName">Vannet</span></h1>
+        <p class="cover-date" data-bind="dateLong">Monday, 28 December 2026</p>
+        <button class="button button--gold cover-button" id="open-invitation" type="button">
+          <svg class="cover-heart" viewBox="0 0 160 140" aria-hidden="true" focusable="false">
+            <path d="M80 128C68 117 24 88 12 56C1 27 20 8 47 12C64 14 74 27 80 38C86 27 96 14 113 12C140 8 159 27 148 56C136 88 92 117 80 128Z"></path>
+            <path class="cover-heart-line" d="M28 54C25 31 43 21 58 24C68 26 76 35 80 44C84 35 92 26 102 24C117 21 135 31 132 54"></path>
+          </svg>
+          <span class="cover-heart-label" data-en="Click to open" data-km="បើកសំបុត្រអញ្ជើញ">Click to open</span>
+        </button>
+        <p class="cover-note" data-en="With love, from our families" data-km="ដោយក្តីស្រឡាញ់ ពីក្រុមគ្រួសារយើងខ្ញុំ">With love, from our families</p>
+        <span class="cover-khmer-ornament cover-khmer-ornament--bottom" aria-hidden="true">❖</span>
+      </div>
     </div>
   </div>
 
@@ -162,6 +165,18 @@
       </div>
     </section>
 
+    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow" data-en="MOMENTS WE’LL KEEP" data-km="អនុស្សាវរីយ៍ដែលយើងនឹងរក្សាទុក">MOMENTS WE’LL KEEP</p>
+          <h2 id="gallery-title" data-en="A little of our story" data-km="រឿងរ៉ាវតូចៗរបស់យើង">A little of our story</h2>
+          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <p class="gallery-note" data-en="Tap any photograph to view the full frame." data-km="ចុចលើរូបថត ដើម្បីមើលរូបពេញ។">Tap any photograph to view the full frame.</p>
+      </div>
+    </section>
+
     <section class="location section-pad" id="location" aria-labelledby="location-title">
       <div class="section-shell location-grid">
         <div class="location-copy reveal">
@@ -182,18 +197,6 @@
           </div>
           <div class="map-caption"><span data-en="Phnom Penh · city overview" data-km="រាជធានីភ្នំពេញ · ទិដ្ឋភាពទូទៅ">Phnom Penh · city overview</span><span class="map-live-dot" aria-hidden="true"></span></div>
         </div>
-      </div>
-    </section>
-
-    <section class="gallery section-pad" id="gallery" aria-labelledby="gallery-title">
-      <div class="section-shell">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-en="MOMENTS WE’LL KEEP" data-km="អនុស្សាវរីយ៍ដែលយើងនឹងរក្សាទុក">MOMENTS WE’LL KEEP</p>
-          <h2 id="gallery-title" data-en="A little of our story" data-km="រឿងរ៉ាវតូចៗរបស់យើង">A little of our story</h2>
-          <span class="heading-flourish" aria-hidden="true">❧ ✦ ❧</span>
-        </div>
-        <div class="gallery-grid" id="gallery-grid"></div>
-        <p class="gallery-note" data-en="Tap any photograph to view the full frame." data-km="ចុចលើរូបថត ដើម្បីមើលរូបពេញ។">Tap any photograph to view the full frame.</p>
       </div>
     </section>
 

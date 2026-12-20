@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 1152" fill="none" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="khmer-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f2dfa9"/>
+      <stop offset=".5" stop-color="#a97831"/>
+      <stop offset="1" stop-color="#ead08b"/>
+    </linearGradient>
+    <g id="lotus" stroke="url(#khmer-gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 4C-8-10-7-25 0-38 7-25 8-10 0 4Z" stroke-width="2.1"/>
+      <path d="M-5 4C-20-4-29-17-27-30-14-25-7-14-5 4ZM5 4C20-4 29-17 27-30 14-25 7-14 5 4Z" stroke-width="2"/>
+      <path d="M-10 5C-29 1-41-10-44-23-27-21-15-12-10 5ZM10 5C29 1 41-10 44-23 27-21 15-12 10 5Z" stroke-width="1.8"/>
+      <path d="M-43 8Q0 21 43 8M-30 14Q0 25 30 14M-15 19Q0 25 15 19" stroke-width="1.4"/>
+      <circle cy="8" r="3" fill="#c69a55" stroke="none"/>
+    </g>
+    <g id="kbach-flame" stroke="url(#khmer-gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 98C-20 82-25 62 0 43 25 24 20 8 0 0 39 5 50 35 28 57 12 73 13 87 30 96 17 102 7 103 0 98Z" stroke-width="2.8"/>
+      <path d="M0 88C-12 74-14 61 2 47 17 35 19 23 10 14 29 23 30 41 14 54 3 65 4 77 17 87M-1 88C12 74 14 61-2 47-17 35-19 23-10 14-29 23-30 41-14 54-3 65-4 77-17 87" stroke-width="1.9"/>
+      <path d="M-4 75C-31 72-44 56-40 38-27 47-16 45-14 33-13 25-18 20-28 19-8 9 7 22 4 39 2 51-9 57-23 52m27 23C31 72 44 56 40 38 27 47 16 45 14 33 13 25 18 20 28 19 8 9-7 22-4 39-2 51 9 57 23 52" stroke-width="2.3"/>
+      <path d="M-27 90Q0 102 27 90M-18 96Q0 105 18 96" stroke-width="1.6"/>
+    </g>
+    <g id="apsara" stroke="url(#khmer-gold)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M68 45 75 28l7 10 10-24 8 24 10-10 7 17M71 48q21-12 42 0l-4 10H75Z" fill="rgba(169,120,49,.14)" stroke-width="2"/>
+      <path d="M82 61q14-8 28 0l4 7-4 18q-13 9-26 0l-5-17Z" fill="rgba(169,120,49,.12)" stroke-width="1.7"/>
+      <path d="M83 70q12 5 24 0m-16 9q5 3 9 0m-9 13q12 7 24 0m-21 6q9 6 18 0m-17 12q9 5 17 0" stroke-width="1.1"/>
+      <path d="M78 99q18 9 37 0l10 24q-11 17-28 24-17-8-28-24Z" fill="rgba(169,120,49,.16)" stroke-width="1.8"/>
+      <path d="M79 104q-20-5-28-24-4-10-14-13m48 41q-15-9-21-26m48 22q17-3 26-18 5-9 14-11m-44 29q15-8 22-22" stroke-width="2"/>
+      <path d="M38 66q-7-4-12 1m12-1 6-8m81 9q7-5 13-1m-13 1-5-8" stroke-width="1.2"/>
+      <path d="M98 146q-3 25-21 42l-31 24q19 6 39-3l29-21 23-27m-30-15q6 23 28 34l29 13q-19 10-43 1l-27-19" stroke-width="2"/>
+      <path d="M75 111q22 11 44 0m-36 24q16 8 32 0m-58 45q13 5 26-2m24-15q13 11 29 17" stroke-width="1"/>
+      <path d="M43 213q38 14 82 0m-91 10q47 17 100 0" stroke-width="1.6"/>
+      <path d="M90 48l5-7 5 7-5 5ZM80 97q16 10 33 0m-27 7q12 8 24 0m-18 38 16 0m-10 0v12m10-12v12" stroke-width="1.1"/>
+    </g>
+  </defs>
+  <g stroke="url(#khmer-gold)" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="17" y="17" width="734" height="1118" rx="14" stroke-width="2.2"/>
+    <rect x="27" y="27" width="714" height="1098" rx="10" stroke-width="1.1"/>
+    <path d="M39 245V67q0-24 25-24h120m400 0h120q25 0 25 24v178M39 907v178q0 24 25 24h120m400 0h120q25 0 25-24V907" stroke-width="1.5"/>
+    <path d="M183 43q22-16 45 0 23 16 46 0m12 0q20-14 39-1m118 0q22-16 45 0 23 16 46 0m-345 1067q22 16 45 0 23-16 46 0m12 0q20 14 39 1m118 0q22 16 45 0 23-16 46 0" stroke-width="1.6"/>
+    <path d="M50 254C78 270 40 287 64 302s29 31 2 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47" stroke-width="1.4"/>
+    <path d="M50 254C78 270 40 287 64 302s29 31 2 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47-27 31 0 47 27 31 0 47" transform="translate(768 0) scale(-1 1)" stroke-width="1.4"/>
+    <path d="M51 249v-8m0 665v8m666-673v8m0 665v8" stroke-width="1.4"/>
+    <path d="M175 1109q-11-18 0-34 11 16 0 34m418 0q11-18 0-34-11 16 0 34" stroke-width="1.4"/>
+  </g>
+  <g opacity=".96">
+    <use href="#kbach-flame" transform="translate(63 280) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 368) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 456) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 544) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 632) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 720) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(63 808) scale(.75)"/>
+    <use href="#kbach-flame" transform="translate(705 280) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 368) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 456) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 544) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 632) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 720) scale(-.75 .75)"/>
+    <use href="#kbach-flame" transform="translate(705 808) scale(-.75 .75)"/>
+    <use href="#apsara" transform="translate(5 42) scale(.82)"/>
+    <use href="#apsara" transform="translate(763 42) scale(-.82 .82)"/>
+    <use href="#apsara" transform="translate(5 896) scale(.82)"/>
+    <use href="#apsara" transform="translate(763 896) scale(-.82 .82)"/>
+    <use href="#lotus" transform="translate(384 68) scale(1.35)"/>
+    <use href="#lotus" transform="translate(384 1082) rotate(180) scale(1.35)"/>
+    <use href="#lotus" transform="translate(40 575) rotate(-90) scale(.58)"/>
+    <use href="#lotus" transform="translate(728 575) rotate(90) scale(.58)"/>
+    <use href="#kbach-flame" transform="translate(220 62) rotate(90) scale(.48)"/>
+    <use href="#kbach-flame" transform="translate(290 62) rotate(90) scale(.48)"/>
+    <use href="#kbach-flame" transform="translate(478 62) rotate(-90) scale(-.48 .48)"/>
+    <use href="#kbach-flame" transform="translate(548 62) rotate(-90) scale(-.48 .48)"/>
+    <use href="#kbach-flame" transform="translate(220 1088) rotate(-90) scale(.48)"/>
+    <use href="#kbach-flame" transform="translate(290 1088) rotate(-90) scale(.48)"/>
+    <use href="#kbach-flame" transform="translate(478 1088) rotate(90) scale(-.48 .48)"/>
+    <use href="#kbach-flame" transform="translate(548 1088) rotate(90) scale(-.48 .48)"/>
+  </g>
+</svg>

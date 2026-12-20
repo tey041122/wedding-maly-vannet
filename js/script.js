@@ -141,12 +141,12 @@ const WEDDING = {
     }
   ],
   gallery: [
-    { src: "assets/images/couple.jpg", alt: "Vannet and Maly sharing a quiet moment", altKm: "រូបថតកូនកំលោះ និងកូនក្រមុំជាមួយគ្នា" },
-    { src: "assets/images/portraits/bride.jpg", alt: "Maly in her wedding dress", altKm: "កូនក្រមុំក្នុងសម្លៀកបំពាក់មង្គលការ" },
-    { src: "assets/images/portraits/groom.jpg", alt: "Vannet in his wedding suit", altKm: "កូនកំលោះក្នុងឈុតមង្គលការ" },
-    { src: "assets/images/gallery/moment-1.jpg", alt: "Vannet and Maly together among flowers", altKm: "គូស្វាមីភរិយាជាមួយផ្កា" },
-    { src: "assets/images/gallery/moment-2.jpg", alt: "A tender moment from the couple’s portrait session", altKm: "អនុស្សាវរីយ៍ដ៏ផ្អែមល្ហែមរបស់គូស្វាមីភរិយា" },
-    { src: "assets/images/gallery/moment-3.jpg", alt: "The couple celebrating their love", altKm: "រូបថតអបអរសាទររបស់គូស្វាមីភរិយា" }
+    { src: "assets/images/couple.jpg", orientation: "landscape", alt: "Vannet and Maly sharing a quiet moment", altKm: "រូបថតកូនកំលោះ និងកូនក្រមុំជាមួយគ្នា" },
+    { src: "assets/images/portraits/bride.jpg", orientation: "portrait", alt: "Maly in her wedding dress", altKm: "កូនក្រមុំក្នុងសម្លៀកបំពាក់មង្គលការ" },
+    { src: "assets/images/portraits/groom.jpg", orientation: "portrait", alt: "Vannet in his wedding suit", altKm: "កូនកំលោះក្នុងឈុតមង្គលការ" },
+    { src: "assets/images/gallery/moment-1.jpg", orientation: "portrait", alt: "Vannet and Maly together among flowers", altKm: "គូស្វាមីភរិយាជាមួយផ្កា" },
+    { src: "assets/images/gallery/moment-2.jpg", orientation: "portrait", alt: "A tender moment from the couple’s portrait session", altKm: "អនុស្សាវរីយ៍ដ៏ផ្អែមល្ហែមរបស់គូស្វាមីភរិយា" },
+    { src: "assets/images/gallery/moment-3.jpg", orientation: "landscape", alt: "The couple celebrating their love", altKm: "រូបថតអបអរសាទររបស់គូស្វាមីភរិយា" }
   ]
 };
 
@@ -360,6 +360,7 @@ function renderGallery() {
     const button = document.createElement("button");
     button.className = "gallery-item reveal";
     button.type = "button";
+    button.dataset.orientation = photo.orientation;
     const alt = currentLanguage === "km" ? photo.altKm || photo.alt : photo.alt;
     button.setAttribute("aria-label", `Open photo ${index + 1}: ${alt}`);
     button.dataset.photoIndex = String(index);
