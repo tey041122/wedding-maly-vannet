@@ -2346,23 +2346,6 @@ body {
   box-sizing: border-box;
 }
 
-.cover-mandala-bg {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: clamp(230px, 62vw, 400px);
-  height: clamp(230px, 62vw, 400px);
-  transform: translate(-50%, -50%);
-  opacity: .16;
-  pointer-events: none;
-  z-index: 0;
-}
-.cover-mandala-bg svg {
-  width: 100%;
-  height: 100%;
-  animation: mandala-spin-plain 70s linear infinite;
-}
-
 .cover-lotus-crest,
 .cover-frame .eyebrow,
 .cover-khmer,
@@ -2676,9 +2659,6 @@ body {
   0%, 100% { opacity: 0; transform: scale(.6); }
   50% { opacity: .88; transform: scale(1.15); }
 }
-@keyframes mandala-spin-plain {
-  to { transform: rotate(360deg); }
-}
 @keyframes lotus-bloom {
   from { opacity: 0; transform: scale(.74) translateY(6px); }
   to { opacity: 1; transform: scale(1) translateY(0); }
@@ -2803,7 +2783,6 @@ body {
   .gold-spark,
   .khmer-petal,
   .cover-light-sweep,
-  .cover-mandala-bg svg,
   .cover-lotus-crest,
   .cover-khmer,
   .cover-open-pulse,
