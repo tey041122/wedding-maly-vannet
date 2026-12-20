@@ -511,13 +511,13 @@ if (WEDDING.backgroundMusic) {
 }
 
 // Subtle depth parallax on desktop pointer movement over the Khmer cover.
-if (coverFrame && window.matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches) {
+if (cover && window.matchMedia("(pointer: fine) and (prefers-reduced-motion: no-preference)").matches) {
   cover.addEventListener("pointermove", (event) => {
     if (cover.hidden || cover.classList.contains("is-opening")) return;
     const x = (event.clientX / window.innerWidth - 0.5) * -14;
     const y = (event.clientY / window.innerHeight - 0.5) * -10;
-    coverFrame.style.setProperty("--parallax-x", `${x.toFixed(1)}px`);
-    coverFrame.style.setProperty("--parallax-y", `${y.toFixed(1)}px`);
+    cover.style.setProperty("--parallax-x", `${x.toFixed(1)}px`);
+    cover.style.setProperty("--parallax-y", `${y.toFixed(1)}px`);
   }, { passive: true });
 }
 

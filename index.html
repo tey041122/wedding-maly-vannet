@@ -9,18 +9,58 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Moul&family=Noto+Serif+Khmer:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261220-km-fix">
-  <script src="js/script.js?v=20261220-km-fix" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=20261220-royal">
+  <script src="js/script.js?v=20261220-royal" defer></script>
 </head>
 <body>
   <div class="page-grain" aria-hidden="true"></div>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <div class="opening-cover" id="opening-cover" role="dialog" aria-modal="true" aria-labelledby="cover-title">
-    <div class="cover-backdrop" aria-hidden="true"></div>
-    <div class="cover-curtain cover-curtain--left" aria-hidden="true"></div>
-    <div class="cover-curtain cover-curtain--right" aria-hidden="true"></div>
+    <!-- Soft sage-ivory silk atmosphere + dreamy misted Angkor temple -->
+    <div class="cover-scene" id="cover-scene" aria-hidden="true">
+      <img class="cover-temple-background" src="assets/images/angkor-wat-sunset.png" alt="" fetchpriority="high">
+      <div class="cover-mist-layer"></div>
+      <div class="cover-sun-glow"></div>
+    </div>
 
-    <div class="cover-particles cover-particles--bg" aria-hidden="true">
+    <!-- Swaying botanical jasmine & sage corner bouquets -->
+    <img class="cover-botanical cover-botanical--tr" src="assets/images/floral-cover-bouquet.svg" alt="" aria-hidden="true">
+    <img class="cover-botanical cover-botanical--bl" src="assets/images/floral-cover-bouquet.svg" alt="" aria-hidden="true">
+
+    <!-- Delicate dangling golden heart charms (inspired by the printed card) -->
+    <div class="cover-chimes" aria-hidden="true">
+      <div class="cover-chime cover-chime--1">
+        <span class="cover-chime-string"></span>
+        <svg viewBox="0 0 24 22"><path d="M12 20C10 18 3 13.5 2 8.2 1.2 4.2 4.2 1.5 7.8 2 9.8 2.3 11.2 3.8 12 5.4 12.8 3.8 14.2 2.3 16.2 2 19.8 1.5 22.8 4.2 22 8.2 21 13.5 14 18 12 20Z"/></svg>
+      </div>
+      <div class="cover-chime cover-chime--2">
+        <span class="cover-chime-string"></span>
+        <svg viewBox="0 0 24 22" class="is-hollow"><path d="M12 20C10 18 3 13.5 2 8.2 1.2 4.2 4.2 1.5 7.8 2 9.8 2.3 11.2 3.8 12 5.4 12.8 3.8 14.2 2.3 16.2 2 19.8 1.5 22.8 4.2 22 8.2 21 13.5 14 18 12 20Z"/></svg>
+      </div>
+      <div class="cover-chime cover-chime--3">
+        <span class="cover-chime-string"></span>
+        <svg viewBox="0 0 24 22"><path d="M12 20C10 18 3 13.5 2 8.2 1.2 4.2 4.2 1.5 7.8 2 9.8 2.3 11.2 3.8 12 5.4 12.8 3.8 14.2 2.3 16.2 2 19.8 1.5 22.8 4.2 22 8.2 21 13.5 14 18 12 20Z"/></svg>
+      </div>
+      <div class="cover-chime cover-chime--4">
+        <span class="cover-chime-string"></span>
+        <svg viewBox="0 0 24 22" class="is-hollow"><path d="M12 20C10 18 3 13.5 2 8.2 1.2 4.2 4.2 1.5 7.8 2 9.8 2.3 11.2 3.8 12 5.4 12.8 3.8 14.2 2.3 16.2 2 19.8 1.5 22.8 4.2 22 8.2 21 13.5 14 18 12 20Z"/></svg>
+      </div>
+    </div>
+
+    <!-- Floating antique-gold dust sparkles & translucent jasmine petals -->
+    <div class="cover-particles" aria-hidden="true">
+      <span class="gold-spark gold-spark--1"></span>
+      <span class="gold-spark gold-spark--2"></span>
+      <span class="gold-spark gold-spark--3"></span>
+      <span class="gold-spark gold-spark--4"></span>
+      <span class="gold-spark gold-spark--5"></span>
+      <span class="gold-spark gold-spark--6"></span>
+      <span class="gold-spark gold-spark--7"></span>
+      <span class="gold-spark gold-spark--8"></span>
+      <span class="gold-spark gold-spark--9"></span>
+      <span class="gold-spark gold-spark--10"></span>
+      <span class="gold-spark gold-spark--11"></span>
+      <span class="gold-spark gold-spark--12"></span>
       <svg class="khmer-petal khmer-petal--1" viewBox="0 0 32 32"><path d="M16 2C11 9 7 15 16 28 25 15 21 9 16 2Z"/></svg>
       <svg class="khmer-petal khmer-petal--2" viewBox="0 0 32 32"><path d="M16 3C9 10 8 19 16 29 24 19 23 10 16 3Z"/></svg>
       <svg class="khmer-petal khmer-petal--3" viewBox="0 0 32 32"><path d="M16 2C11 9 7 15 16 28 25 15 21 9 16 2Z"/></svg>
@@ -29,6 +69,11 @@
       <svg class="khmer-petal khmer-petal--6" viewBox="0 0 32 32"><path d="M16 3C9 10 8 19 16 29 24 19 23 10 16 3Z"/></svg>
     </div>
 
+    <!-- Silk palace curtains parting when opened -->
+    <div class="cover-curtain cover-curtain--left" aria-hidden="true"></div>
+    <div class="cover-curtain cover-curtain--right" aria-hidden="true"></div>
+
+    <!-- Delicate inner gold frame -->
     <div class="cover-frame" id="cover-frame">
       <div class="cover-ornaments" aria-hidden="true">
         <div class="cover-border-outer"></div>
@@ -36,127 +81,106 @@
         <span class="cover-light-sweep cover-light-sweep--left"></span>
         <span class="cover-light-sweep cover-light-sweep--right"></span>
 
-        <svg class="kbach-corner kbach-corner--tl" viewBox="0 0 96 96" fill="none">
+        <svg class="kbach-corner kbach-corner--tl" viewBox="0 0 88 88" fill="none">
           <defs>
-            <linearGradient id="kbach-grad-tl" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#58735e"/>
-              <stop offset="48%" stop-color="#c49b6c"/>
-              <stop offset="100%" stop-color="#a7686a"/>
+            <linearGradient id="royal-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#8f6726"/>
+              <stop offset="45%" stop-color="#d4ad62"/>
+              <stop offset="100%" stop-color="#a57934"/>
             </linearGradient>
           </defs>
-          <path class="kbach-stroke" d="M6 88V24Q6 6 24 6h64" stroke="url(#kbach-grad-tl)" stroke-width="2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M15 74V28Q15 15 28 15h46" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 46C16 37 19 26 29 22c-1 9-4 17-7 24Zm24-24C37 16 26 19 22 29c9-1 17-4 24-7Z" stroke="url(#kbach-grad-tl)" stroke-width="1.4" fill="rgba(196,155,108,.18)"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 22C24 14 33 10 42 13c-7 2-12 5-16 10M22 22C14 24 10 33 13 42c2-7 5-12 10-16" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="24" cy="24" r="3" fill="#a7686a"/>
+          <path class="kbach-stroke" d="M6 80V22Q6 6 22 6h58" stroke="url(#royal-gold)" stroke-width="1.8" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M14 68V26Q14 14 26 14h42" stroke="url(#royal-gold)" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M22 42C16 34 19 24 28 20c-1 8-3 15-6 22Zm20-20C34 16 24 19 20 28c8-1 15-3 22-6Z" stroke="url(#royal-gold)" stroke-width="1.3" fill="rgba(212,173,98,.2)"/>
+          <circle cx="22" cy="22" r="2.6" fill="#b8893a"/>
         </svg>
-        <svg class="kbach-corner kbach-corner--tr" viewBox="0 0 96 96" fill="none">
-          <path class="kbach-stroke" d="M6 88V24Q6 6 24 6h64" stroke="url(#kbach-grad-tl)" stroke-width="2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M15 74V28Q15 15 28 15h46" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 46C16 37 19 26 29 22c-1 9-4 17-7 24Zm24-24C37 16 26 19 22 29c9-1 17-4 24-7Z" stroke="url(#kbach-grad-tl)" stroke-width="1.4" fill="rgba(196,155,108,.18)"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 22C24 14 33 10 42 13c-7 2-12 5-16 10M22 22C14 24 10 33 13 42c2-7 5-12 10-16" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="24" cy="24" r="3" fill="#a7686a"/>
+        <svg class="kbach-corner kbach-corner--tr" viewBox="0 0 88 88" fill="none">
+          <path class="kbach-stroke" d="M6 80V22Q6 6 22 6h58" stroke="url(#royal-gold)" stroke-width="1.8" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M14 68V26Q14 14 26 14h42" stroke="url(#royal-gold)" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M22 42C16 34 19 24 28 20c-1 8-3 15-6 22Zm20-20C34 16 24 19 20 28c8-1 15-3 22-6Z" stroke="url(#royal-gold)" stroke-width="1.3" fill="rgba(212,173,98,.2)"/>
+          <circle cx="22" cy="22" r="2.6" fill="#b8893a"/>
         </svg>
-        <svg class="kbach-corner kbach-corner--bl" viewBox="0 0 96 96" fill="none">
-          <path class="kbach-stroke" d="M6 88V24Q6 6 24 6h64" stroke="url(#kbach-grad-tl)" stroke-width="2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M15 74V28Q15 15 28 15h46" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 46C16 37 19 26 29 22c-1 9-4 17-7 24Zm24-24C37 16 26 19 22 29c9-1 17-4 24-7Z" stroke="url(#kbach-grad-tl)" stroke-width="1.4" fill="rgba(196,155,108,.18)"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 22C24 14 33 10 42 13c-7 2-12 5-16 10M22 22C14 24 10 33 13 42c2-7 5-12 10-16" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="24" cy="24" r="3" fill="#a7686a"/>
+        <svg class="kbach-corner kbach-corner--bl" viewBox="0 0 88 88" fill="none">
+          <path class="kbach-stroke" d="M6 80V22Q6 6 22 6h58" stroke="url(#royal-gold)" stroke-width="1.8" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M14 68V26Q14 14 26 14h42" stroke="url(#royal-gold)" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M22 42C16 34 19 24 28 20c-1 8-3 15-6 22Zm20-20C34 16 24 19 20 28c8-1 15-3 22-6Z" stroke="url(#royal-gold)" stroke-width="1.3" fill="rgba(212,173,98,.2)"/>
+          <circle cx="22" cy="22" r="2.6" fill="#b8893a"/>
         </svg>
-        <svg class="kbach-corner kbach-corner--br" viewBox="0 0 96 96" fill="none">
-          <path class="kbach-stroke" d="M6 88V24Q6 6 24 6h64" stroke="url(#kbach-grad-tl)" stroke-width="2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M15 74V28Q15 15 28 15h46" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 46C16 37 19 26 29 22c-1 9-4 17-7 24Zm24-24C37 16 26 19 22 29c9-1 17-4 24-7Z" stroke="url(#kbach-grad-tl)" stroke-width="1.4" fill="rgba(196,155,108,.18)"/>
-          <path class="kbach-stroke kbach-stroke--delay" d="M22 22C24 14 33 10 42 13c-7 2-12 5-16 10M22 22C14 24 10 33 13 42c2-7 5-12 10-16" stroke="url(#kbach-grad-tl)" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="24" cy="24" r="3" fill="#a7686a"/>
+        <svg class="kbach-corner kbach-corner--br" viewBox="0 0 88 88" fill="none">
+          <path class="kbach-stroke" d="M6 80V22Q6 6 22 6h58" stroke="url(#royal-gold)" stroke-width="1.8" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M14 68V26Q14 14 26 14h42" stroke="url(#royal-gold)" stroke-width="1.1" stroke-linecap="round"/>
+          <path class="kbach-stroke kbach-stroke--delay" d="M22 42C16 34 19 24 28 20c-1 8-3 15-6 22Zm20-20C34 16 24 19 20 28c8-1 15-3 22-6Z" stroke="url(#royal-gold)" stroke-width="1.3" fill="rgba(212,173,98,.2)"/>
+          <circle cx="22" cy="22" r="2.6" fill="#b8893a"/>
         </svg>
       </div>
 
       <div class="cover-content">
-        <div class="cover-top">
-          <div class="cover-mandala-wrap" aria-hidden="true">
-            <svg class="cover-mandala" viewBox="0 0 180 180" fill="none">
-              <circle cx="90" cy="90" r="80" stroke="url(#kbach-grad-tl)" stroke-width=".7" stroke-dasharray="3 6" opacity=".55"/>
-              <circle cx="90" cy="90" r="62" stroke="url(#kbach-grad-tl)" stroke-width=".8" opacity=".4"/>
-              <g stroke="url(#kbach-grad-tl)" stroke-width="1" opacity=".5">
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(45 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(90 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(135 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(180 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(225 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(270 90 90)"/>
-                <path d="M90 14C97 30 97 44 90 56 83 44 83 30 90 14Z" transform="rotate(315 90 90)"/>
-              </g>
-            </svg>
-            <svg class="cover-lotus-emblem" viewBox="0 0 120 68" fill="none">
-              <path d="M60 56C51 39 52 21 60 6c8 15 9 33 0 50Z" fill="rgba(237,201,199,.42)" stroke="url(#kbach-grad-tl)" stroke-width="1.5"/>
-              <path d="M56 56C39 49 28 36 29 20c14 6 23 19 27 36Zm8 0c17-7 28-20 27-36-14 6-23 19-27 36Z" fill="rgba(238,244,237,.65)" stroke="url(#kbach-grad-tl)" stroke-width="1.4"/>
-              <path d="M51 57C31 57 16 48 9 34c16 1 31 9 42 23Zm18 0c20 0 35-9 42-23-16 1-31 9-42 23Z" stroke="url(#kbach-grad-tl)" stroke-width="1.2"/>
-              <path d="M22 61Q60 67 98 61" stroke="url(#kbach-grad-tl)" stroke-width="1.3" stroke-linecap="round"/>
-              <circle cx="60" cy="60" r="2.6" fill="#a7686a"/>
-            </svg>
-          </div>
-          <p class="eyebrow cover-stagger cover-stagger--1" data-en="YOU HAVE AN INVITATION" data-km="សូមគោរពអញ្ជើញ">YOU HAVE AN INVITATION</p>
-          <p class="cover-khmer" lang="km">សិរីមង្គលអាពាហ៍ពិពាហ៍</p>
+        <!-- Soft rotating sacred lotus mandala watermark behind the centerpiece -->
+        <div class="cover-mandala-bg" aria-hidden="true">
+          <svg viewBox="0 0 260 260" fill="none">
+            <circle cx="130" cy="130" r="120" stroke="url(#royal-gold)" stroke-width=".8" stroke-dasharray="3 8"/>
+            <circle cx="130" cy="130" r="96" stroke="url(#royal-gold)" stroke-width=".7"/>
+            <g stroke="url(#royal-gold)" stroke-width=".9">
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(30 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(60 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(90 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(120 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(150 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(180 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(210 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(240 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(270 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(300 130 130)"/>
+              <path d="M130 16C140 42 140 62 130 82 120 62 120 42 130 16Z" transform="rotate(330 130 130)"/>
+            </g>
+          </svg>
         </div>
 
-        <div class="cover-arch-shell cover-stagger cover-stagger--3" aria-hidden="true">
-          <div class="cover-arch-frame">
-            <div class="cover-scene">
-              <img class="cover-temple-background" src="assets/images/angkor-wat-sunset.png" alt="" fetchpriority="high">
-              <div class="cover-sun-halo"></div>
-              <div class="cover-water-shimmer"></div>
-            </div>
-            <div class="cover-arch-motes">
-              <span class="khmer-mote khmer-mote--1"></span>
-              <span class="khmer-mote khmer-mote--2"></span>
-              <span class="khmer-mote khmer-mote--3"></span>
-              <span class="khmer-mote khmer-mote--4"></span>
-              <span class="khmer-mote khmer-mote--5"></span>
-              <span class="khmer-mote khmer-mote--6"></span>
-            </div>
-          </div>
-          <span class="cover-arch-gem">❖</span>
+        <svg class="cover-lotus-crest cover-stagger cover-stagger--1" viewBox="0 0 120 58" fill="none" aria-hidden="true">
+          <path d="M60 48C52 33 53 17 60 4c7 13 8 29 0 44Z" fill="rgba(212,173,98,.26)" stroke="url(#royal-gold)" stroke-width="1.5"/>
+          <path d="M56 48C41 42 31 30 32 16c13 5 21 17 24 32Zm8 0c15-6 25-18 24-32-13 5-21 17-24 32Z" fill="rgba(238,244,237,.6)" stroke="url(#royal-gold)" stroke-width="1.3"/>
+          <path d="M51 49C33 49 19 41 12 28c15 1 28 8 39 21Zm18 0c18 0 32-8 39-21-15 1-28 8-39 21Z" stroke="url(#royal-gold)" stroke-width="1.15"/>
+          <path d="M24 53Q60 58 96 53" stroke="url(#royal-gold)" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="60" cy="52" r="2.4" fill="#b8893a"/>
+        </svg>
+
+        <p class="eyebrow cover-stagger cover-stagger--2" data-en="THE WEDDING CELEBRATION" data-km="សូមគោរពអញ្ជើញចូលរួម">THE WEDDING CELEBRATION</p>
+
+        <p class="cover-khmer" lang="km">សិរីមង្គលអាពាហ៍ពិពាហ៍</p>
+
+        <div class="cover-monogram cover-stagger cover-stagger--3" aria-hidden="true">
+          <span class="cover-monogram-ring"></span>
+          <span class="cover-monogram-text">V<i>&amp;</i>M</span>
         </div>
 
-        <div class="cover-bottom">
-          <p class="cover-from cover-stagger cover-stagger--3" data-en="from" data-km="ពី">from</p>
-          <h1 id="cover-title" class="cover-stagger cover-stagger--4">
-            <span data-bind="brideName">Maly</span>
-            <span class="ampersand">&amp;</span>
-            <span data-bind="groomName">Vannet</span>
-          </h1>
-          <div class="cover-divider cover-stagger cover-stagger--5" aria-hidden="true">
-            <span></span><i>❖</i><span></span>
-          </div>
-          <p class="cover-date cover-stagger cover-stagger--5" data-bind="dateLong">Monday, 28 December 2026</p>
+        <h1 id="cover-title" class="cover-stagger cover-stagger--4">
+          <span data-bind="brideName">Maly</span>
+          <span class="ampersand">&amp;</span>
+          <span data-bind="groomName">Vannet</span>
+        </h1>
 
-          <button class="button button--gold cover-button cover-stagger cover-stagger--6" id="open-invitation" type="button">
-            <span class="cover-button-ripple" aria-hidden="true"></span>
-            <span class="cover-button-ripple cover-button-ripple--delay" aria-hidden="true"></span>
-            <svg class="cover-heart" viewBox="0 0 160 140" aria-hidden="true" focusable="false">
-              <defs>
-                <linearGradient id="seal-fill" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#fffdf9"/>
-                  <stop offset="55%" stop-color="#fcf1ee"/>
-                  <stop offset="100%" stop-color="#eef4ed"/>
-                </linearGradient>
-                <linearGradient id="seal-gold" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#58735e"/>
-                  <stop offset="50%" stop-color="#c49b6c"/>
-                  <stop offset="100%" stop-color="#a7686a"/>
-                </linearGradient>
-              </defs>
-              <path class="cover-heart-shape" d="M80 128C68 117 24 88 12 56C1 27 20 8 47 12C64 14 74 27 80 38C86 27 96 14 113 12C140 8 159 27 148 56C136 88 92 117 80 128Z" fill="url(#seal-fill)" stroke="url(#seal-gold)" stroke-width="2.2"></path>
-              <path class="cover-heart-line" d="M28 54C25 31 43 21 58 24C68 26 76 35 80 44C84 35 92 26 102 24C117 21 135 31 132 54"></path>
-            </svg>
-            <span class="cover-heart-label" data-en="Click to open" data-km="បើកសំបុត្រអញ្ជើញ">Click to open</span>
-          </button>
-
-          <p class="cover-note cover-stagger cover-stagger--7" data-en="With love, from our families" data-km="ដោយក្តីស្រឡាញ់ ពីក្រុមគ្រួសារយើងខ្ញុំ">With love, from our families</p>
+        <div class="cover-divider cover-stagger cover-stagger--5" aria-hidden="true">
+          <span></span><i>❖</i><span></span>
         </div>
+
+        <p class="cover-date cover-stagger cover-stagger--5">
+          <span data-bind="dateLong">Monday, 28 December 2026</span>
+          <span class="cover-date-sep">·</span>
+          <span data-bind="time">5:00 PM</span>
+        </p>
+
+        <button class="cover-open-btn cover-stagger cover-stagger--6" id="open-invitation" type="button">
+          <span class="cover-open-pulse" aria-hidden="true"></span>
+          <span class="cover-open-sheen" aria-hidden="true"></span>
+          <svg class="cover-open-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 20c-3-4-2.5-8 0-12 2.5 4 3 8 0 12Z" stroke="currentColor" stroke-width="1.4" fill="rgba(255,250,240,.3)"/>
+            <path d="M11 20c-4.5-1.5-7-5-6.8-8.8 3.6 1.5 6 4.7 6.8 8.8Zm2 0c4.5-1.5 7-5 6.8-8.8-3.6 1.5-6 4.7-6.8 8.8Z" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+          <span class="cover-open-label" data-en="Open Invitation" data-km="បើកសំបុត្រអញ្ជើញ">Open Invitation</span>
+        </button>
+
+        <p class="cover-note cover-stagger cover-stagger--7" data-en="With love and blessings from our families" data-km="ដោយក្តីស្រឡាញ់ និងពរជ័យពីក្រុមគ្រួសារយើងខ្ញុំ">With love and blessings from our families</p>
       </div>
     </div>
   </div>
