@@ -2005,3 +2005,769 @@ body {
   .cover-from { margin-top: 8px; }
   .cover-button { margin-top: 2vh; }
 }
+
+/* =========================================================
+   Motion Khmer Opening Cover Redesign
+   Twilight Angkor Wat + Animated Kbach + Floating Lotus Petals
+   ========================================================= */
+.opening-cover {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  overflow: hidden;
+  color: #fff8eb;
+  background: #1b0f17;
+  isolation: isolate;
+  transition: opacity .55s .58s ease, visibility .55s .58s ease;
+}
+
+.cover-backdrop {
+  position: absolute;
+  inset: -40px;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.cover-backdrop-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  filter: blur(28px) saturate(1.1) brightness(.38);
+  transform: scale(1.12);
+  animation: khmer-backdrop-breathe 18s ease-in-out infinite alternate;
+}
+
+.cover-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 45%, rgba(196, 128, 120, .18), rgba(20, 10, 17, .82) 72%);
+}
+
+/* Palace gate curtains for cinematic reveal */
+.cover-curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 5;
+  width: 50.5%;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    repeating-linear-gradient(45deg, transparent 0 22px, rgba(242, 213, 148, .05) 22px 23px),
+    linear-gradient(180deg, #24131c 0%, #311924 50%, #1c0f16 100%);
+  box-shadow: inset 0 0 80px rgba(0, 0, 0, .55);
+  transition: transform 1s cubic-bezier(.72, .02, .22, 1), opacity .28s ease;
+}
+.cover-curtain--left {
+  left: 0;
+  border-right: 1.5px solid rgba(242, 213, 148, .65);
+  transform: translateX(-102%);
+}
+.cover-curtain--right {
+  right: 0;
+  border-left: 1.5px solid rgba(242, 213, 148, .65);
+  transform: translateX(102%);
+}
+
+.opening-cover.is-opening {
+  opacity: 0;
+  visibility: hidden;
+  transform: none;
+}
+.opening-cover.is-opening .cover-frame {
+  animation: cover-frame-exit .7s var(--motion-ease) forwards;
+}
+.opening-cover.is-opening .cover-curtain {
+  opacity: 1;
+}
+.opening-cover.is-opening .cover-curtain--left {
+  animation: curtain-pass-left 1.05s cubic-bezier(.65, .02, .25, 1) forwards;
+}
+.opening-cover.is-opening .cover-curtain--right {
+  animation: curtain-pass-right 1.05s cubic-bezier(.65, .02, .25, 1) forwards;
+}
+
+.cover-frame {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  container-type: inline-size;
+  width: min(100vw, 560px);
+  height: 100svh;
+  height: 100dvh;
+  max-height: 980px;
+  min-height: 0;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  outline: 0;
+  background: #23131b;
+  box-shadow: 0 30px 100px rgba(0, 0, 0, .62), 0 0 0 1px rgba(244, 216, 155, .24);
+  backdrop-filter: none;
+  animation: cover-frame-enter .9s var(--motion-ease) both;
+}
+.cover-frame::before,
+.cover-frame::after {
+  display: none;
+}
+
+/* Scene layer: Angkor Wat sunset with slow breathing zoom + glow */
+.cover-scene {
+  position: absolute;
+  inset: -14px;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transform: translate3d(var(--parallax-x, 0px), var(--parallax-y, 0px), 0);
+  transition: transform .45s cubic-bezier(.2, .8, .2, 1);
+  will-change: transform;
+}
+
+.cover-temple-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center 50%;
+  opacity: 1;
+  filter: saturate(1.12) contrast(1.06) brightness(.95);
+  transform-origin: center 46%;
+  transform: scale(1.08);
+  animation: khmer-ken-burns 24s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.cover-sun-halo {
+  position: absolute;
+  top: 22%;
+  left: 50%;
+  width: 115cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(255, 224, 168, .44) 0%, rgba(240, 158, 148, .22) 28%, rgba(196, 108, 130, .06) 54%, transparent 72%);
+  transform: translate(-50%, -50%);
+  mix-blend-mode: screen;
+  animation: sun-halo-pulse 6.5s ease-in-out infinite alternate;
+}
+
+.cover-water-shimmer {
+  position: absolute;
+  right: 0;
+  bottom: 12%;
+  left: 0;
+  height: 36%;
+  background:
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 228, 178, .07) 0px,
+      transparent 2px,
+      transparent 10px,
+      rgba(244, 184, 168, .04) 12px
+    );
+  opacity: .55;
+  mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, .9) 35%, transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, .9) 35%, transparent);
+  animation: water-ripple 5.2s ease-in-out infinite alternate;
+}
+
+.cover-temple-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(24, 12, 20, .74) 0%,
+      rgba(36, 18, 28, .48) 20%,
+      rgba(48, 22, 34, .08) 38%,
+      rgba(24, 12, 20, .06) 54%,
+      rgba(28, 14, 22, .62) 72%,
+      rgba(22, 10, 17, .88) 88%,
+      rgba(18, 8, 14, .95) 100%
+    ),
+    radial-gradient(ellipse at 50% 44%, transparent 38%, rgba(16, 8, 13, .45) 100%);
+}
+
+/* Floating golden dust motes & Khmer petals */
+.cover-particles {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.khmer-mote {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff6d6 0%, #f2c978 48%, transparent 72%);
+  box-shadow: 0 0 10px rgba(247, 219, 148, .75);
+  opacity: 0;
+  animation: mote-rise linear infinite;
+}
+.khmer-mote--1 { left: 10%; width: 4px; height: 4px; animation-duration: 9.5s; animation-delay: 0s; }
+.khmer-mote--2 { left: 22%; width: 3px; height: 3px; animation-duration: 12s; animation-delay: -3.2s; }
+.khmer-mote--3 { left: 34%; width: 5px; height: 5px; animation-duration: 10.5s; animation-delay: -6.1s; }
+.khmer-mote--4 { left: 48%; width: 3px; height: 3px; animation-duration: 13.5s; animation-delay: -1.8s; }
+.khmer-mote--5 { left: 58%; width: 4px; height: 4px; animation-duration: 9s; animation-delay: -4.5s; }
+.khmer-mote--6 { left: 69%; width: 5px; height: 5px; animation-duration: 11.5s; animation-delay: -7.4s; }
+.khmer-mote--7 { left: 81%; width: 3px; height: 3px; animation-duration: 10s; animation-delay: -2.6s; }
+.khmer-mote--8 { left: 90%; width: 4px; height: 4px; animation-duration: 12.8s; animation-delay: -5.9s; }
+.khmer-mote--9 { left: 16%; width: 3px; height: 3px; animation-duration: 14s; animation-delay: -8.2s; }
+.khmer-mote--10 { left: 74%; width: 4px; height: 4px; animation-duration: 11s; animation-delay: -9.1s; }
+
+.khmer-petal {
+  position: absolute;
+  top: -28px;
+  width: 16px;
+  height: 16px;
+  fill: url(#kbach-grad-tl);
+  opacity: 0;
+  filter: drop-shadow(0 0 6px rgba(244, 212, 146, .45));
+  animation: petal-fall ease-in-out infinite;
+}
+.khmer-petal--1 { left: 14%; width: 15px; animation-duration: 13s; animation-delay: -.5s; }
+.khmer-petal--2 { left: 32%; width: 11px; animation-duration: 16s; animation-delay: -5.5s; }
+.khmer-petal--3 { left: 54%; width: 14px; animation-duration: 14.5s; animation-delay: -9.2s; }
+.khmer-petal--4 { left: 73%; width: 12px; animation-duration: 17s; animation-delay: -3.1s; }
+.khmer-petal--5 { left: 86%; width: 16px; animation-duration: 15s; animation-delay: -11.4s; }
+.khmer-petal--6 { left: 42%; width: 10px; animation-duration: 18s; animation-delay: -13.6s; }
+
+/* Animated Khmer Kbach border, corners & finials */
+.cover-ornaments {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.cover-border-outer {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(244, 216, 155, .48);
+  border-radius: 6px;
+  box-shadow: inset 0 0 18px rgba(244, 216, 155, .08);
+  animation: border-fade-in 1.4s .2s both ease;
+}
+
+.cover-border-inner {
+  position: absolute;
+  inset: 19px;
+  border: 1px solid rgba(244, 216, 155, .24);
+  border-radius: 3px;
+  animation: border-fade-in 1.6s .35s both ease;
+}
+
+.cover-light-sweep {
+  position: absolute;
+  top: 22px;
+  width: 2px;
+  height: 110px;
+  background: linear-gradient(180deg, transparent, rgba(255, 240, 196, .95), transparent);
+  filter: blur(.5px);
+  opacity: 0;
+  animation: border-light-travel 6s ease-in-out infinite;
+}
+.cover-light-sweep--left { left: 11px; }
+.cover-light-sweep--right { right: 11px; animation-delay: -3s; }
+
+.kbach-corner {
+  position: absolute;
+  width: clamp(58px, 16cqw, 88px);
+  height: clamp(58px, 16cqw, 88px);
+  filter: drop-shadow(0 0 8px rgba(244, 212, 146, .28));
+  animation: kbach-glow 4.8s ease-in-out infinite alternate;
+}
+.kbach-corner--tl { top: 8px; left: 8px; }
+.kbach-corner--tr { top: 8px; right: 8px; transform: scaleX(-1); }
+.kbach-corner--bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+.kbach-corner--br { right: 8px; bottom: 8px; transform: scale(-1, -1); }
+
+.kbach-finial {
+  position: absolute;
+  left: 50%;
+  width: clamp(150px, 44cqw, 224px);
+  height: auto;
+  filter: drop-shadow(0 0 10px rgba(244, 212, 146, .35));
+  animation: kbach-glow 5.2s ease-in-out infinite alternate;
+}
+.kbach-finial--top { top: 2px; transform: translateX(-50%); }
+.kbach-finial--bottom { bottom: 2px; transform: translateX(-50%) scaleY(-1); }
+
+.kbach-stroke {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 280;
+  animation: kbach-draw 1.9s .25s cubic-bezier(.3, .1, .2, 1) forwards;
+}
+.kbach-stroke--delay {
+  animation-delay: .55s;
+}
+
+/* Content layout: sky title top, open Angkor Wat middle, names & lotus seal bottom */
+.cover-content {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(56px, 8svh, 74px) 10% clamp(58px, 8.2svh, 76px);
+  text-align: center;
+}
+
+.cover-top,
+.cover-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cover-horizon-gap {
+  flex: 1 1 auto;
+  min-height: clamp(120px, 24svh, 240px);
+}
+
+.cover-mandala-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(74px, 20cqw, 108px);
+  height: clamp(54px, 14cqw, 78px);
+  margin-bottom: 4px;
+}
+
+.cover-mandala {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(118px, 31cqw, 168px);
+  height: clamp(118px, 31cqw, 168px);
+  transform: translate(-50%, -50%);
+  opacity: .52;
+  animation: mandala-spin 55s linear infinite;
+}
+
+.cover-lotus-emblem {
+  position: relative;
+  z-index: 1;
+  width: clamp(68px, 18cqw, 100px);
+  height: auto;
+  filter: drop-shadow(0 0 14px rgba(255, 226, 160, .48));
+  animation: lotus-bloom 1.2s .2s both var(--motion-ease), lotus-float 4.8s 1.4s ease-in-out infinite;
+}
+
+.cover-frame .eyebrow {
+  margin: 0 0 6px;
+  color: #f4dca5;
+  font-size: clamp(8.5px, 2.2cqw, 11px);
+  font-weight: 600;
+  letter-spacing: .28em;
+  text-shadow: 0 2px 12px rgba(16, 6, 12, .9);
+}
+
+.cover-khmer {
+  margin: 0;
+  padding: .18em .12em;
+  font-family: var(--khmer);
+  font-size: clamp(16px, 4.4cqw, 24px);
+  line-height: 1.85;
+  letter-spacing: .02em;
+  background: linear-gradient(
+    110deg,
+    #f2d590 0%,
+    #fff6dc 38%,
+    #d4a251 52%,
+    #fff2c7 66%,
+    #ecc87c 100%
+  );
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(16, 6, 12, .88));
+  animation: cover-rise .95s .55s both var(--motion-ease), gold-text-shimmer 5.5s 1.5s linear infinite;
+}
+
+.cover-from {
+  margin: 0;
+  color: #f0c2ba;
+  font-family: var(--script);
+  font-size: clamp(24px, 6.4cqw, 36px);
+  line-height: 1;
+  text-shadow: 0 2px 12px rgba(15, 6, 11, .9);
+}
+
+.cover-frame h1 {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: .18em;
+  width: min(100%, 480px);
+  margin: 4px auto 0;
+  padding: 2px 8px;
+  border: 0;
+  outline: 0;
+  color: #fff6e1;
+  font-family: var(--script);
+  font-size: clamp(40px, 11cqw, 64px);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.12;
+  text-transform: none;
+  text-shadow: 0 3px 22px rgba(14, 5, 10, .92), 0 0 28px rgba(242, 200, 120, .3);
+  animation: cover-rise 1s .78s both var(--motion-ease);
+}
+.cover-frame h1::before,
+.cover-frame h1::after {
+  display: none;
+}
+.cover-frame h1 span:not(.ampersand) {
+  white-space: nowrap;
+}
+.cover-frame .ampersand {
+  padding: 0 .06em;
+  color: #f0c879;
+  font-size: .56em;
+  font-style: normal;
+}
+
+.cover-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: min(72%, 250px);
+  margin: 4px auto 6px;
+  color: #f2d590;
+  font-size: 11px;
+  line-height: 1;
+}
+.cover-divider span {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(242, 213, 144, .75));
+}
+.cover-divider span:last-child {
+  transform: scaleX(-1);
+}
+.cover-divider i {
+  font-style: normal;
+  filter: drop-shadow(0 0 8px rgba(244, 212, 146, .6));
+}
+
+.cover-date {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #f7e6bf;
+  font-family: var(--serif);
+  font-size: clamp(13px, 3.2cqw, 17px);
+  letter-spacing: .12em;
+  text-shadow: 0 2px 12px rgba(14, 5, 10, .92);
+}
+
+/* Animated heart seal open button with golden ripple rings */
+.cover-button {
+  position: relative;
+  flex: 0 0 auto;
+  width: clamp(112px, 27cqw, 146px);
+  height: clamp(98px, 23.5cqw, 128px);
+  min-height: 0;
+  margin-top: clamp(12px, 2.4svh, 24px);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  color: #fff6de;
+  background: transparent;
+  box-shadow: none;
+  isolation: isolate;
+  overflow: visible;
+  cursor: pointer;
+  transition: transform .35s var(--motion-ease);
+}
+.cover-button::after {
+  display: none;
+}
+.cover-button:hover {
+  color: #fffaf0;
+  background: transparent;
+  transform: translateY(-3px) scale(1.045);
+}
+.cover-button:focus-visible {
+  outline: 2px solid #f7e3ab;
+  outline-offset: 6px;
+  border-radius: 50%;
+}
+
+.cover-button-ripple {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 78%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(244, 214, 146, .58);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scale(.78);
+  pointer-events: none;
+  z-index: 0;
+  animation: seal-ripple 2.8s ease-out infinite;
+}
+.cover-button-ripple--delay {
+  animation-delay: -1.4s;
+}
+
+.cover-heart {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, .5)) drop-shadow(0 0 18px rgba(244, 206, 128, .32));
+  animation: heart-glow 3.2s ease-in-out infinite alternate;
+}
+.cover-heart > path:first-child {
+  fill: rgba(42, 18, 28, .78);
+  stroke: url(#seal-gold);
+  stroke-width: 2;
+  transition: fill .3s ease, stroke-width .3s ease;
+}
+.cover-heart-line {
+  fill: none;
+  stroke: rgba(255, 232, 178, .55);
+  stroke-width: 1.2;
+}
+.cover-button:hover .cover-heart > path:first-child {
+  fill: rgba(68, 28, 40, .88);
+  stroke-width: 2.4;
+}
+
+.cover-heart-label {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 78%;
+  margin: -6px auto 0;
+  color: #fff2cf;
+  font-family: var(--serif);
+  font-size: clamp(8.5px, 2.3cqw, 11px);
+  font-weight: 600;
+  letter-spacing: .14em;
+  line-height: 1.38;
+  text-transform: uppercase;
+  text-shadow: 0 1px 10px rgba(15, 5, 10, .95);
+}
+
+.cover-note {
+  margin: clamp(8px, 1.4svh, 14px) 0 0;
+  color: rgba(248, 232, 198, .88);
+  font-family: var(--serif);
+  font-size: clamp(12px, 3cqw, 15px);
+  font-style: italic;
+  text-shadow: 0 2px 10px rgba(14, 5, 10, .92);
+}
+
+/* Staggered entrance */
+.cover-stagger {
+  opacity: 0;
+  animation: cover-rise .9s both var(--motion-ease);
+}
+.cover-stagger--1 { animation-delay: .42s; }
+.cover-stagger--2 { animation-delay: .56s; }
+.cover-stagger--3 { animation-delay: .72s; }
+.cover-stagger--4 { animation-delay: .84s; }
+.cover-stagger--5 { animation-delay: .98s; }
+.cover-stagger--6 { animation-delay: 1.12s; }
+.cover-stagger--7 { animation-delay: 1.24s; }
+
+/* Keyframes */
+@keyframes cover-frame-enter {
+  from { opacity: 0; transform: scale(.98); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes cover-frame-exit {
+  from { opacity: 1; transform: scale(1); filter: blur(0); }
+  to { opacity: 0; transform: scale(1.06); filter: blur(4px); }
+}
+@keyframes khmer-ken-burns {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.14); }
+}
+@keyframes khmer-backdrop-breathe {
+  from { transform: scale(1.12); }
+  to { transform: scale(1.2); }
+}
+@keyframes sun-halo-pulse {
+  from { opacity: .62; transform: translate(-50%, -50%) scale(.92); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+}
+@keyframes water-ripple {
+  from { opacity: .35; transform: translateY(0) scaleX(1); }
+  to { opacity: .72; transform: translateY(5px) scaleX(1.03); }
+}
+@keyframes mandala-spin {
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+@keyframes lotus-bloom {
+  from { opacity: 0; transform: scale(.72) translateY(8px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes lotus-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes kbach-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes kbach-glow {
+  from { filter: drop-shadow(0 0 6px rgba(244, 212, 146, .24)); }
+  to { filter: drop-shadow(0 0 13px rgba(255, 232, 168, .58)); }
+}
+@keyframes border-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes border-light-travel {
+  0% { top: 24px; opacity: 0; }
+  12% { opacity: .85; }
+  88% { opacity: .85; }
+  100% { top: calc(100% - 134px); opacity: 0; }
+}
+@keyframes gold-text-shimmer {
+  0% { background-position: 180% 0; }
+  100% { background-position: -40% 0; }
+}
+@keyframes cover-rise {
+  from { opacity: 0; translate: 0 16px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes mote-rise {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) scale(.6); }
+  18% { opacity: .82; }
+  78% { opacity: .58; }
+  100% { opacity: 0; transform: translate3d(18px, -102svh, 0) scale(1.1); }
+}
+@keyframes petal-fall {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(0deg); }
+  12% { opacity: .68; }
+  50% { transform: translate3d(26px, 50svh, 0) rotate(160deg); }
+  88% { opacity: .5; }
+  100% { opacity: 0; transform: translate3d(-16px, 108svh, 0) rotate(330deg); }
+}
+@keyframes seal-ripple {
+  0% { opacity: .72; transform: translate(-50%, -50%) scale(.76); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.48); }
+}
+@keyframes heart-glow {
+  from { transform: scale(1); filter: drop-shadow(0 8px 20px rgba(0, 0, 0, .5)) drop-shadow(0 0 12px rgba(244, 206, 128, .26)); }
+  to { transform: scale(1.03); filter: drop-shadow(0 8px 24px rgba(0, 0, 0, .55)) drop-shadow(0 0 24px rgba(255, 224, 152, .56)); }
+}
+@keyframes curtain-pass-left {
+  0% { transform: translateX(-102%); }
+  38% { transform: translateX(0); }
+  100% { transform: translateX(-102%); }
+}
+@keyframes curtain-pass-right {
+  0% { transform: translateX(102%); }
+  38% { transform: translateX(0); }
+  100% { transform: translateX(102%); }
+}
+
+/* Mobile & short-screen polish */
+@media (max-width: 560px) {
+  .cover-frame {
+    width: 100vw;
+    max-height: none;
+    box-shadow: none;
+  }
+  .cover-content {
+    padding: clamp(50px, 7.4svh, 64px) 8% clamp(52px, 7.6svh, 68px);
+  }
+  .cover-horizon-gap {
+    min-height: clamp(96px, 22svh, 210px);
+  }
+  .cover-border-outer { inset: 8px; }
+  .cover-border-inner { inset: 14px; }
+  .kbach-corner--tl { top: 4px; left: 4px; }
+  .kbach-corner--tr { top: 4px; right: 4px; }
+  .kbach-corner--bl { bottom: 4px; left: 4px; }
+  .kbach-corner--br { right: 4px; bottom: 4px; }
+  .cover-light-sweep--left { left: 7px; }
+  .cover-light-sweep--right { right: 7px; }
+}
+
+@media (max-width: 380px) {
+  .cover-khmer { font-size: 15px; }
+  .cover-frame h1 { font-size: 38px; }
+  .cover-date { font-size: 12px; letter-spacing: .08em; }
+}
+
+@media (max-height: 700px) {
+  .cover-content {
+    padding-top: 46px;
+    padding-bottom: 50px;
+  }
+  .cover-horizon-gap {
+    min-height: 52px;
+  }
+  .cover-mandala-wrap {
+    width: 64px;
+    height: 44px;
+  }
+  .cover-mandala {
+    width: 100px;
+    height: 100px;
+  }
+  .cover-lotus-emblem {
+    width: 56px;
+  }
+  .cover-button {
+    width: 98px;
+    height: 86px;
+    margin-top: 8px;
+  }
+  .cover-note {
+    margin-top: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-backdrop-img,
+  .cover-temple-background,
+  .cover-sun-halo,
+  .cover-water-shimmer,
+  .khmer-mote,
+  .khmer-petal,
+  .cover-light-sweep,
+  .cover-mandala,
+  .cover-lotus-emblem,
+  .cover-khmer,
+  .cover-button-ripple,
+  .cover-heart,
+  .kbach-corner,
+  .kbach-finial {
+    animation: none !important;
+  }
+  .kbach-stroke {
+    stroke-dashoffset: 0 !important;
+  }
+  .cover-stagger {
+    opacity: 1 !important;
+  }
+}
