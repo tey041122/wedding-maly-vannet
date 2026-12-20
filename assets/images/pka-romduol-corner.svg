@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <!-- Soft creamy butter-gold gradients inspired by real Pka Romduol petals -->
+    <radialGradient id="rc-outer" cx="50%" cy="84%" r="86%">
+      <stop offset="0%" stop-color="#c39239"/>
+      <stop offset="26%" stop-color="#e5c572"/>
+      <stop offset="64%" stop-color="#f6e9be"/>
+      <stop offset="100%" stop-color="#fdf9eb"/>
+    </radialGradient>
+    <radialGradient id="rc-outer-cup" cx="50%" cy="22%" r="74%">
+      <stop offset="0%" stop-color="#fffef6" stop-opacity=".78"/>
+      <stop offset="56%" stop-color="#e9cc80" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#9e7127" stop-opacity=".3"/>
+    </radialGradient>
+    <radialGradient id="rc-inner" cx="50%" cy="86%" r="84%">
+      <stop offset="0%" stop-color="#b4802a"/>
+      <stop offset="30%" stop-color="#dbb763"/>
+      <stop offset="70%" stop-color="#f1e0a7"/>
+      <stop offset="100%" stop-color="#fcf4d9"/>
+    </radialGradient>
+    <radialGradient id="rc-center" cx="44%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fae6a2"/>
+      <stop offset="52%" stop-color="#c89238"/>
+      <stop offset="100%" stop-color="#875a1a"/>
+    </radialGradient>
+    <radialGradient id="rc-bud-grad" cx="42%" cy="35%" r="72%">
+      <stop offset="0%" stop-color="#fcf7e1"/>
+      <stop offset="58%" stop-color="#ebd088"/>
+      <stop offset="100%" stop-color="#bf9140"/>
+    </radialGradient>
+    <linearGradient id="rc-stroke" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b8944f" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#926a29" stop-opacity=".7"/>
+    </linearGradient>
+
+    <!-- Soft muted watercolor sage-olive leaf tones matching the cover palette -->
+    <linearGradient id="rc-leaf-deep" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#5c7457"/>
+      <stop offset="55%" stop-color="#7c9676"/>
+      <stop offset="100%" stop-color="#a5baa0"/>
+    </linearGradient>
+    <linearGradient id="rc-leaf-mid" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#70896b"/>
+      <stop offset="56%" stop-color="#91a88c"/>
+      <stop offset="100%" stop-color="#bccbba"/>
+    </linearGradient>
+    <linearGradient id="rc-leaf-soft" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#839b7e"/>
+      <stop offset="60%" stop-color="#a5b8a0"/>
+      <stop offset="100%" stop-color="#ced9ca"/>
+    </linearGradient>
+    <radialGradient id="rc-wash-gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ebd087" stop-opacity=".24"/>
+      <stop offset="100%" stop-color="#ebd087" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rc-wash-sage" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8ca486" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#8ca486" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Single outer fleshy Pka Romduol petal pointing upward from (0,0) -->
+    <g id="rc-p-out">
+      <path d="M0 0 C-14 -6 -24 -20 -21 -35 C-18 -47 -8 -53 0 -60 C8 -53 18 -47 21 -35 C24 -20 14 -6 0 0Z" fill="url(#rc-outer)" stroke="url(#rc-stroke)" stroke-width=".95" stroke-linejoin="round"/>
+      <path d="M0 -3 C-9 -9 -15 -22 -13 -34 C-11 -43 -5 -48 0 -54 C5 -48 11 -43 13 -34 C15 -22 9 -9 0 -3Z" fill="url(#rc-outer-cup)"/>
+      <path d="M0 -5 C-1.8 -17 -1.8 -32 0 -50" stroke="#b3883e" stroke-opacity=".3" stroke-width=".85" stroke-linecap="round"/>
+      <path d="M-18 -34 C-15 -45 -7 -50 0 -56 C7 -50 15 -45 18 -34" stroke="#fffef7" stroke-opacity=".72" stroke-width=".85" stroke-linecap="round"/>
+    </g>
+
+    <!-- Single inner cupped Pka Romduol petal pointing upward from (0,0) -->
+    <g id="rc-p-in">
+      <path d="M0 0 C-11 -5 -18 -16 -16 -28 C-14 -37 -6 -42 0 -48 C6 -42 14 -37 16 -28 C18 -16 11 -5 0 0Z" fill="url(#rc-inner)" stroke="url(#rc-stroke)" stroke-width=".95" stroke-linejoin="round"/>
+      <path d="M0 -2 C-7 -7 -11 -17 -10 -27 C-9 -34 -4 -38 0 -43 C4 -38 9 -34 10 -27 C11 -17 7 -7 0 -2Z" fill="#fffaf0" fill-opacity=".26"/>
+      <path d="M0 -4 C-1 -14 -1 -26 0 -40" stroke="#a07328" stroke-opacity=".34" stroke-width=".8" stroke-linecap="round"/>
+      <path d="M-12 -26 C-10 -35 -5 -39 0 -44 C5 -39 10 -35 12 -26" stroke="#fffdf4" stroke-opacity=".68" stroke-width=".75" stroke-linecap="round"/>
+    </g>
+
+    <!-- Full front-facing Pka Romduol blossom (two alternating whorls of 3) -->
+    <g id="romduol-front">
+      <use href="#rc-p-out" transform="rotate(0) translate(0 -2)"/>
+      <use href="#rc-p-out" transform="rotate(120) translate(0 -2)"/>
+      <use href="#rc-p-out" transform="rotate(240) translate(0 -2)"/>
+      <use href="#rc-p-in" transform="rotate(60) translate(0 -1)"/>
+      <use href="#rc-p-in" transform="rotate(180) translate(0 -1)"/>
+      <use href="#rc-p-in" transform="rotate(300) translate(0 -1)"/>
+      <circle r="10.5" fill="#9a6a22" fill-opacity=".18"/>
+      <circle r="7.8" fill="url(#rc-center)" stroke="#885b1c" stroke-opacity=".5" stroke-width=".7"/>
+      <g fill="#fff5cc" fill-opacity=".86">
+        <circle cx="0" cy="-4" r=".95"/>
+        <circle cx="3.4" cy="-2" r=".9"/>
+        <circle cx="3.4" cy="2" r=".95"/>
+        <circle cx="0" cy="4" r=".85"/>
+        <circle cx="-3.4" cy="2" r=".95"/>
+        <circle cx="-3.4" cy="-2" r=".9"/>
+        <circle cx="0" cy="0" r="1.2" fill="#ffe794"/>
+      </g>
+    </g>
+
+    <!-- Three-quarter tilted Pka Romduol blossom -->
+    <g id="romduol-tilt">
+      <g transform="scale(1 .82)">
+        <use href="#romduol-front"/>
+      </g>
+    </g>
+
+    <!-- Side-profile drooping Pka Romduol blossom with calyx -->
+    <g id="romduol-side">
+      <path d="M0 -18 C1 -10 1 -4 0 0" stroke="#6f8769" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-10 -2 C-5 -8 5 -8 10 -2 C6 4 -6 4 -10 -2Z" fill="#779072" stroke="#536b4e" stroke-opacity=".6" stroke-width=".8"/>
+      <!-- Back outer petal -->
+      <path d="M-3 0 C-18 6 -28 24 -22 40 C-16 50 -6 46 0 36 C6 46 16 50 22 40 C28 24 18 6 3 0Z" fill="url(#rc-outer)" stroke="url(#rc-stroke)" stroke-width=".95" stroke-linejoin="round"/>
+      <!-- Left and right flaring petals -->
+      <path d="M-2 0 C-20 8 -34 22 -30 37 C-24 44 -14 40 -7 26 C-3 17 -2 8 -2 0Z" fill="url(#rc-outer)" stroke="url(#rc-stroke)" stroke-width=".95"/>
+      <path d="M2 0 C20 8 34 22 30 37 C24 44 14 40 7 26 C3 17 2 8 2 0Z" fill="url(#rc-outer)" stroke="url(#rc-stroke)" stroke-width=".95"/>
+      <!-- Center cupped inner petal -->
+      <path d="M0 1 C-11 8 -16 24 -10 38 C-5 47 5 47 10 38 C16 24 11 8 0 1Z" fill="url(#rc-inner)" stroke="url(#rc-stroke)" stroke-width=".95"/>
+      <path d="M0 6 C-1 18 -1 30 0 40" stroke="#a07328" stroke-opacity=".3" stroke-width=".85" stroke-linecap="round"/>
+      <path d="M-9 32 C-5 42 5 42 9 32" stroke="#fffdf4" stroke-opacity=".68" stroke-width=".85" stroke-linecap="round"/>
+    </g>
+
+    <!-- Plump creamy-gold Pka Romduol bud -->
+    <g id="romduol-bud">
+      <path d="M0 -14 L0 -2" stroke="#6f8769" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M0 0 C-10 6 -12 20 -5 28 C-2 31 2 31 5 28 C12 20 10 6 0 0Z" fill="url(#rc-bud-grad)" stroke="url(#rc-stroke)" stroke-width=".9"/>
+      <path d="M-7 1 C-3 6 0 7 0 7 C0 7 3 6 7 1 C4 -4 -4 -4 -7 1Z" fill="#779072" stroke="#536b4e" stroke-opacity=".55" stroke-width=".7"/>
+      <path d="M-3 10 C-4 17 -3 22 -1 26" stroke="#fffdf4" stroke-opacity=".65" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Slender oblong Pka Romduol leaf (origin at stem base, pointing right to x=76) -->
+    <g id="leaf-long">
+      <path d="M0 0 C18 -16 48 -18 76 0 C48 18 18 16 0 0Z" stroke="#566f51" stroke-opacity=".46" stroke-width=".85" stroke-linejoin="round"/>
+      <path d="M2 0 C22 -2 48 -2 72 0" stroke="#4f674a" stroke-opacity=".42" stroke-width=".8" stroke-linecap="round"/>
+      <path d="M20 -1 C26 -6 32 -8 38 -8 M36 -1 C42 -6 48 -7 54 -6 M22 1 C28 6 34 8 40 8 M38 1 C44 6 50 7 56 6" stroke="#eef3ea" stroke-opacity=".34" stroke-width=".65" stroke-linecap="round"/>
+    </g>
+
+    <!-- Smaller soft rounded leaf -->
+    <g id="leaf-small">
+      <path d="M0 0 C14 -13 36 -14 56 0 C36 14 14 13 0 0Z" stroke="#566f51" stroke-opacity=".42" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M2 0 C18 -1.5 36 -1.5 52 0" stroke="#4f674a" stroke-opacity=".36" stroke-width=".75" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Soft translucent watercolor pigment washes behind the main floral clusters -->
+  <circle cx="482" cy="112" r="118" fill="url(#rc-wash-gold)"/>
+  <circle cx="378" cy="118" r="92" fill="url(#rc-wash-sage)"/>
+  <circle cx="515" cy="245" r="105" fill="url(#rc-wash-sage)"/>
+  <circle cx="496" cy="368" r="92" fill="url(#rc-wash-gold)"/>
+
+  <!-- Natural woody olive-brown curving branch skeleton -->
+  <g stroke="#70785a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M604 34 C540 52 465 78 360 100 C255 122 152 104 62 128" stroke-width="3.6" stroke-opacity=".78"/>
+    <path d="M568 48 C544 132 528 228 510 342 C498 418 508 484 480 554" stroke-width="3.2" stroke-opacity=".74"/>
+    <path d="M466 77 C426 116 392 162 356 218" stroke-width="2.1" stroke-opacity=".68"/>
+    <path d="M324 106 C276 80 226 62 170 60" stroke-width="1.9" stroke-opacity=".64"/>
+    <path d="M524 236 C480 264 440 302 406 346" stroke-width="1.9" stroke-opacity=".64"/>
+    <path d="M506 392 C474 426 446 462 426 502" stroke-width="1.5" stroke-opacity=".58"/>
+    <path d="M180 112 C142 136 110 154 78 164" stroke-width="1.35" stroke-opacity=".56"/>
+  </g>
+
+  <!-- Layered botanical leaves along every branch (back layer first) -->
+  <g>
+    <!-- Upper-left sweeping branch leaves -->
+    <use href="#leaf-long" fill="url(#rc-leaf-deep)" transform="translate(515 62) rotate(-142) scale(1.12)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-mid)" transform="translate(490 72) rotate(134) scale(1.06)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-soft)" transform="translate(418 90) rotate(-126) scale(.98)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-deep)" transform="translate(394 94) rotate(148) scale(1.04)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(324 106) rotate(-138) scale(1.08)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-soft)" transform="translate(278 111) rotate(156) scale(.94)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-deep)" transform="translate(242 78) rotate(-162) scale(.96)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-soft)" transform="translate(202 64) rotate(172) scale(.84)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(174 60) rotate(-156) scale(.76)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-mid)" transform="translate(198 112) rotate(-162) scale(.88)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-soft)" transform="translate(148 118) rotate(152) scale(.86)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-deep)" transform="translate(106 122) rotate(-166) scale(.82)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-soft)" transform="translate(74 126) rotate(168) scale(.72)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(114 148) rotate(162) scale(.7)"/>
+
+    <!-- Inner diagonal twig leaves -->
+    <use href="#leaf-long" fill="url(#rc-leaf-soft)" transform="translate(432 114) rotate(116) scale(.9)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-deep)" transform="translate(402 152) rotate(158) scale(.92)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(374 186) rotate(102) scale(.82)"/>
+
+    <!-- Right descending branch leaves -->
+    <use href="#leaf-long" fill="url(#rc-leaf-deep)" transform="translate(556 124) rotate(126) scale(1.1)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-mid)" transform="translate(544 176) rotate(68) scale(1.04)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-soft)" transform="translate(534 218) rotate(134) scale(1.02)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-deep)" transform="translate(520 278) rotate(116) scale(.98)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(514 316) rotate(64) scale(.96)"/>
+    <use href="#leaf-long" fill="url(#rc-leaf-soft)" transform="translate(466 282) rotate(148) scale(.88)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-deep)" transform="translate(434 318) rotate(124) scale(.82)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(506 392) rotate(128) scale(.92)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-soft)" transform="translate(502 442) rotate(74) scale(.86)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-deep)" transform="translate(494 486) rotate(118) scale(.8)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-soft)" transform="translate(486 522) rotate(94) scale(.72)"/>
+    <use href="#leaf-small" fill="url(#rc-leaf-mid)" transform="translate(454 456) rotate(138) scale(.76)"/>
+  </g>
+
+  <!-- Plump creamy-gold Pka Romduol buds tucked organically along outer tips -->
+  <g>
+    <use href="#romduol-bud" transform="translate(154 62) rotate(102) scale(.82)"/>
+    <use href="#romduol-bud" transform="translate(86 164) rotate(72) scale(.76)"/>
+    <use href="#romduol-bud" transform="translate(264 134) rotate(18) scale(.88)"/>
+    <use href="#romduol-bud" transform="translate(362 214) rotate(28) scale(.92)"/>
+    <use href="#romduol-bud" transform="translate(396 348) rotate(36) scale(.84)"/>
+    <use href="#romduol-bud" transform="translate(434 494) rotate(22) scale(.78)"/>
+    <use href="#romduol-bud" transform="translate(482 542) rotate(10) scale(.76)"/>
+  </g>
+
+  <!-- Authentic Pka Romduol (ផ្ការំដួល) blossom clusters in front, 3/4, and side drooping views -->
+  <g>
+    <!-- Primary lush corner cluster -->
+    <use href="#romduol-side" transform="translate(422 104) rotate(18) scale(.94)"/>
+    <use href="#romduol-tilt" transform="translate(534 152) rotate(24) scale(.92)"/>
+    <use href="#romduol-front" transform="translate(492 92) rotate(-14) scale(1.12)"/>
+
+    <!-- Left sweeping branch blossoms -->
+    <use href="#romduol-side" transform="translate(226 112) rotate(22) scale(.78)"/>
+    <use href="#romduol-tilt" transform="translate(314 114) rotate(-26) scale(.88)"/>
+    <use href="#romduol-front" transform="translate(368 158) rotate(12) scale(.74)"/>
+
+    <!-- Right descending branch blossoms -->
+    <use href="#romduol-side" transform="translate(454 274) rotate(-14) scale(.84)"/>
+    <use href="#romduol-front" transform="translate(514 252) rotate(18) scale(.94)"/>
+    <use href="#romduol-tilt" transform="translate(502 356) rotate(-16) scale(.82)"/>
+    <use href="#romduol-side" transform="translate(498 426) rotate(8) scale(.72)"/>
+  </g>
+</svg>

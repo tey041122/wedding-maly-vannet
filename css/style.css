@@ -2076,15 +2076,16 @@ body {
   animation: sun-halo-pulse 7s ease-in-out infinite alternate;
 }
 
-/* Swaying hand-painted watercolor jasmine & sage corner bouquets */
+/* Swaying Pka Romduol (ផ្ការំដួល) & sage corner bouquets */
 .cover-botanical {
   position: absolute;
   z-index: 1;
-  width: clamp(220px, 34vw, 430px);
+  width: clamp(230px, 36vw, 450px);
   height: auto;
   pointer-events: none;
-  opacity: .94;
-  mix-blend-mode: multiply;
+  opacity: .96;
+  mix-blend-mode: normal;
+  filter: drop-shadow(0 8px 18px rgba(62, 87, 69, .1));
   will-change: transform;
 }
 .cover-botanical--tr {
